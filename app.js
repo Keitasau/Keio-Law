@@ -455,8 +455,11 @@ const App = {
     } else if (phase === 'listening') {
       this.sessionMode    = 'listening';
       this.sessionCorrect = 0;
-      this.setupQuiz();
+      // showScreen を先に呼んで画面遷移を完了させてから setupQuiz する。
+      // 逆順だと画面遷移の DOM 操作が SpeechSynthesis をブロックし、
+      // 1問目の音声が自動再生されないバグが生じる。
       this.showScreen('screen-quiz');
+      setTimeout(() => this.setupQuiz(), 50);
     }
   },
 
@@ -609,7 +612,9 @@ const App = {
     }, 1000);
 
     if (this.sessionMode === 'listening') {
-      setTimeout(() => this.speak(w.word), 300);
+      // 1問目は画面遷移直後のため長めに、2問目以降は 300ms
+      const speakDelay = this.sessionIndex === 0 ? 650 : 300;
+      setTimeout(() => this.speak(w.word), speakDelay);
     }
   },
 
