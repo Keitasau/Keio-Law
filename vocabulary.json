@@ -1,0 +1,3136 @@
+[
+  {
+    "id": 1,
+    "word": "monarchy",
+    "pos": "n.",
+    "meaning": "君主制；王政",
+    "example": "The transition from monarchy to democracy took several centuries in many European countries.",
+    "translation": "多くのヨーロッパ諸国では、君主制から民主主義への移行に数百年を要した。",
+    "etymology": "Greek mono-「一つの」+ arch「支配者」→ 一人の支配者による統治",
+    "derivatives": [
+      "monarch (n.)",
+      "monarchical (adj.)",
+      "monarchist (n.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 1
+  },
+  {
+    "id": 2,
+    "word": "euthanasia",
+    "pos": "n.",
+    "meaning": "安楽死",
+    "example": "The debate over euthanasia raises complex ethical questions about the right to die with dignity.",
+    "translation": "安楽死をめぐる議論は、尊厳ある死への権利という複雑な倫理的問題を提起する。",
+    "etymology": "Greek eu-「良い」+ thanatos「死」→ 苦しまずに逝く「良い死」",
+    "derivatives": [
+      "euthanize (v.)",
+      "physician-assisted suicide (n.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 1
+  },
+  {
+    "id": 3,
+    "word": "oligarchy",
+    "pos": "n.",
+    "meaning": "寡頭政治；少数支配",
+    "example": "Critics argue that the country has become an oligarchy, with a handful of wealthy families controlling its politics.",
+    "translation": "批評家たちは、その国は少数の富裕層が政治を牛耳る寡頭制になったと主張する。",
+    "etymology": "Greek oligos「少ない」+ archein「支配する」→ 少数者による支配",
+    "derivatives": [
+      "oligarch (n.)",
+      "oligarchic (adj.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 1
+  },
+  {
+    "id": 4,
+    "word": "offence",
+    "pos": "n.",
+    "meaning": "違反；犯罪行為（英式綴り）",
+    "example": "Drink-driving is a serious offence that can result in imprisonment.",
+    "translation": "飲酒運転は投獄につながりうる重大な違反行為である。",
+    "etymology": "Latin offendere「つまずく；攻撃する」→ 法・道徳への違反",
+    "derivatives": [
+      "offend (v.)",
+      "offender (n.)",
+      "offensive (adj.)",
+      "offense (米式)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 1
+  },
+  {
+    "id": 5,
+    "word": "decriminalization",
+    "pos": "n.",
+    "meaning": "非犯罪化；刑事罰の撤廃",
+    "example": "The decriminalization of marijuana has been a heated topic in many countries over the past decade.",
+    "translation": "マリファナの非犯罪化は過去10年で多くの国において白熱した議題となっている。",
+    "etymology": "de-「除去」+ criminal + -ization「化」→ 犯罪扱いをやめること",
+    "derivatives": [
+      "decriminalize (v.)",
+      "criminalization (n.)",
+      "criminal (adj.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 1
+  },
+  {
+    "id": 6,
+    "word": "justification",
+    "pos": "n.",
+    "meaning": "正当化；正当な理由",
+    "example": "The government offered no justification for its decision to increase surveillance powers.",
+    "translation": "政府は監視権限を拡大した決定に対して何ら正当な理由を示さなかった。",
+    "etymology": "Latin justus「正しい」+ facere「作る」→ 正しいと示すこと",
+    "derivatives": [
+      "justify (v.)",
+      "justified (adj.)",
+      "unjustified (adj.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 1
+  },
+  {
+    "id": 7,
+    "word": "intervention",
+    "pos": "n.",
+    "meaning": "介入；干渉",
+    "example": "Military intervention in another country's civil war requires careful consideration of international law.",
+    "translation": "他国の内戦への軍事介入には、国際法を慎重に考慮する必要がある。",
+    "etymology": "Latin inter-「間に」+ venire「来る」→ 間に入り込むこと",
+    "derivatives": [
+      "intervene (v.)",
+      "interventionist (adj.)",
+      "non-intervention (n.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 1
+  },
+  {
+    "id": 8,
+    "word": "marijuana",
+    "pos": "n.",
+    "meaning": "マリファナ；大麻",
+    "example": "Several states have moved toward the legalization of marijuana for both medical and recreational use.",
+    "translation": "複数の州が、医療用および嗜好用両方のマリファナ合法化に向けて動いている。",
+    "etymology": "スペイン語由来。Cannabis sativaの乾燥した花・葉を指す俗称",
+    "derivatives": [
+      "cannabis (n.)",
+      "THC (n.)",
+      "decriminalize (v.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 1
+  },
+  {
+    "id": 9,
+    "word": "offender",
+    "pos": "n.",
+    "meaning": "犯罪者；違反者",
+    "example": "Rehabilitation programs aim to reduce the likelihood that offenders will commit crimes again.",
+    "translation": "更生プログラムは、犯罪者が再び犯罪を犯す可能性を減らすことを目的としている。",
+    "etymology": "Latin offendere「攻撃する」+ -er「人」→ 法律や規則に違反した人",
+    "derivatives": [
+      "offend (v.)",
+      "reoffend (v.)",
+      "first-time offender (n.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 1
+  },
+  {
+    "id": 10,
+    "word": "acquit",
+    "pos": "v.",
+    "meaning": "無罪放免にする；無罪とする",
+    "example": "The jury acquitted the defendant after finding insufficient evidence to support the charges.",
+    "translation": "陪審員は訴因を裏付ける証拠が不十分と判断し、被告を無罪とした。",
+    "etymology": "Latin ad-「～へ」+ quietus「静かな」→ 罪の疑いを静める・晴らす",
+    "derivatives": [
+      "acquittal (n.)",
+      "acquitted (adj.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 1
+  },
+  {
+    "id": 11,
+    "word": "accusation",
+    "pos": "n.",
+    "meaning": "告発；非難",
+    "example": "Making false accusations against someone can have serious legal consequences.",
+    "translation": "虚偽の告発をすることは深刻な法的結果をもたらしうる。",
+    "etymology": "Latin ad-「～に対して」+ causa「訴え」→ 誰かを訴えること",
+    "derivatives": [
+      "accuse (v.)",
+      "accused (n.)",
+      "accuser (n.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 1
+  },
+  {
+    "id": 12,
+    "word": "imprisonment",
+    "pos": "n.",
+    "meaning": "投獄；禁錮",
+    "example": "The judge sentenced the convicted man to five years of imprisonment.",
+    "translation": "裁判官は有罪となった男性に5年の禁錮刑を言い渡した。",
+    "etymology": "im-「中に」+ prison「牢獄」+ -ment「状態」→ 牢獄に入れられた状態",
+    "derivatives": [
+      "imprison (v.)",
+      "prisoner (n.)",
+      "life imprisonment (n.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 1
+  },
+  {
+    "id": 13,
+    "word": "restriction",
+    "pos": "n.",
+    "meaning": "制限；規制",
+    "example": "Travel restrictions were imposed to prevent the spread of the disease across borders.",
+    "translation": "国境を越えた感染拡大を防ぐために渡航制限が課された。",
+    "etymology": "Latin re-「後ろへ」+ stringere「縛る」→ 縛って後退させる",
+    "derivatives": [
+      "restrict (v.)",
+      "restrictive (adj.)",
+      "unrestricted (adj.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 2
+  },
+  {
+    "id": 14,
+    "word": "legalization",
+    "pos": "n.",
+    "meaning": "合法化",
+    "example": "The legalization of same-sex marriage was welcomed by human rights advocates worldwide.",
+    "translation": "同性婚の合法化は世界中の人権擁護者に歓迎された。",
+    "etymology": "Latin legalis「法律の」+ -ization「化」→ 法的に認められた状態にすること",
+    "derivatives": [
+      "legalize (v.)",
+      "legal (adj.)",
+      "illegal (adj.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 2
+  },
+  {
+    "id": 15,
+    "word": "legalize",
+    "pos": "v.",
+    "meaning": "合法化する",
+    "example": "Many countries are considering whether to legalize assisted dying for terminally ill patients.",
+    "translation": "多くの国が、末期患者に対する幇助死を合法化するかどうかを検討している。",
+    "etymology": "Latin lex「法律」→ 法的に認める行為",
+    "derivatives": [
+      "legalization (n.)",
+      "legal (adj.)",
+      "decriminalize (v.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 2
+  },
+  {
+    "id": 16,
+    "word": "imprison",
+    "pos": "v.",
+    "meaning": "投獄する；拘禁する",
+    "example": "Journalists who criticize the government risk being imprisoned in some authoritarian states.",
+    "translation": "政府を批判する記者は、権威主義的な国家では投獄されるリスクがある。",
+    "etymology": "im-「中に」+ prison「牢獄」→ 牢獄に入れる動作",
+    "derivatives": [
+      "imprisonment (n.)",
+      "prisoner (n.)",
+      "imprisoned (adj.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 2
+  },
+  {
+    "id": 17,
+    "word": "defendant",
+    "pos": "n.",
+    "meaning": "被告人；被告",
+    "example": "The defendant pleaded not guilty and requested a jury trial.",
+    "translation": "被告は無罪を申し立て、陪審裁判を求めた。",
+    "etymology": "Latin defendere「守る」→ 訴えから身を守る立場の人",
+    "derivatives": [
+      "defence (n.)",
+      "defend (v.)",
+      "defendant's counsel (n.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 2
+  },
+  {
+    "id": 18,
+    "word": "defence",
+    "pos": "n.",
+    "meaning": "弁護；防御（英式綴り）",
+    "example": "The defence argued that their client had acted in self-defence.",
+    "translation": "弁護側は、依頼人が正当防衛として行動したと主張した。",
+    "etymology": "Latin defendere「守る」→ 攻撃・訴えから守る行為",
+    "derivatives": [
+      "defend (v.)",
+      "defender (n.)",
+      "defense (米式)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 2
+  },
+  {
+    "id": 19,
+    "word": "prosecution",
+    "pos": "n.",
+    "meaning": "起訴；検察側",
+    "example": "The prosecution presented DNA evidence to support its case against the accused.",
+    "translation": "検察側は被告に対する立件を支持するためにDNA証拠を提出した。",
+    "etymology": "Latin prosequi「追跡する」→ 犯罪者を法的に追跡すること",
+    "derivatives": [
+      "prosecute (v.)",
+      "prosecutor (n.)",
+      "prosecution witness (n.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 2
+  },
+  {
+    "id": 20,
+    "word": "prosecutor",
+    "pos": "n.",
+    "meaning": "検察官；訴追者",
+    "example": "The prosecutor argued that the evidence clearly showed the defendant's guilt.",
+    "translation": "検察官は、証拠が被告の有罪を明確に示していると主張した。",
+    "etymology": "Latin prosequi「追跡する」+ -or「人」→ 法廷で被告を訴追する人",
+    "derivatives": [
+      "prosecute (v.)",
+      "prosecution (n.)",
+      "district attorney (n.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 2
+  },
+  {
+    "id": 21,
+    "word": "verdict",
+    "pos": "n.",
+    "meaning": "評決；判決",
+    "example": "After three days of deliberation, the jury delivered a not-guilty verdict.",
+    "translation": "3日間の審議の末、陪審は無罪評決を下した。",
+    "etymology": "Latin vere「真に」+ dictum「言われたこと」→ 真実の言葉＝陪審の結論",
+    "derivatives": [
+      "verd (古語)",
+      "not guilty verdict (n.)",
+      "majority verdict (n.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 2
+  },
+  {
+    "id": 22,
+    "word": "lawsuit",
+    "pos": "n.",
+    "meaning": "訴訟；裁判",
+    "example": "She filed a lawsuit against the company for wrongful dismissal.",
+    "translation": "彼女は不当解雇を理由に会社を相手取り訴訟を起こした。",
+    "etymology": "law「法律」+ suit「訴え」→ 法廷での正式な訴え",
+    "derivatives": [
+      "sue (v.)",
+      "litigant (n.)",
+      "file a lawsuit (phr.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 2
+  },
+  {
+    "id": 23,
+    "word": "plea",
+    "pos": "n.",
+    "meaning": "申し立て；（無罪・有罪の）答弁",
+    "example": "The defendant entered a guilty plea in exchange for a reduced sentence.",
+    "translation": "被告は減刑と引き換えに有罪の答弁を行った。",
+    "etymology": "Latin placitum「合意；判決」→ 法廷での正式な申し立て",
+    "derivatives": [
+      "plead (v.)",
+      "plea bargain (n.)",
+      "enter a plea (phr.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 2
+  },
+  {
+    "id": 24,
+    "word": "tyrant",
+    "pos": "n.",
+    "meaning": "暴君；独裁者",
+    "example": "History shows that tyrants eventually lose power when the people rise up against them.",
+    "translation": "歴史は、人々が反旗を翻せば暴君はついに権力を失うことを示している。",
+    "etymology": "Greek tyrannos「絶対的支配者」→ 恐怖によって統治する権力者",
+    "derivatives": [
+      "tyranny (n.)",
+      "tyrannical (adj.)",
+      "tyrannize (v.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 2
+  },
+  {
+    "id": 25,
+    "word": "parliamentary",
+    "pos": "adj.",
+    "meaning": "議会の；議会制の",
+    "example": "The bill passed after a lengthy parliamentary debate lasting several weeks.",
+    "translation": "その法案は数週間にわたる長い議会審議の末に可決された。",
+    "etymology": "Old French parler「話す」→ 話し合う場（議会）に関すること",
+    "derivatives": [
+      "parliament (n.)",
+      "parliamentarian (n.)",
+      "parliamentary democracy (n.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 3
+  },
+  {
+    "id": 26,
+    "word": "gang",
+    "pos": "n.",
+    "meaning": "ギャング；暴力組織",
+    "example": "Gang violence has increased significantly in urban areas over the past decade.",
+    "translation": "都市部でのギャングによる暴力は過去10年で大幅に増加した。",
+    "etymology": "Old Norse gangr「行くこと；集団」→ 一緒に行動する集団",
+    "derivatives": [
+      "gang member (n.)",
+      "gang crime (n.)",
+      "gangster (n.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 3
+  },
+  {
+    "id": 27,
+    "word": "heroin",
+    "pos": "n.",
+    "meaning": "ヘロイン",
+    "example": "The rise in heroin addiction has led many governments to reconsider their drug policies.",
+    "translation": "ヘロイン依存者の増加を受け、多くの政府が薬物政策の見直しを迫られている。",
+    "etymology": "ドイツ語 Heroin（英雄的な）←モルヒネより強力な薬として命名",
+    "derivatives": [
+      "opioid (n.)",
+      "heroin addiction (n.)",
+      "overdose (n.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 3
+  },
+  {
+    "id": 28,
+    "word": "rape",
+    "pos": "n.",
+    "meaning": "強姦；性的暴行",
+    "example": "Stricter sentencing guidelines for rape convictions have been introduced in several countries.",
+    "translation": "強姦の有罪判決に対するより厳格な量刑基準がいくつかの国で導入されている。",
+    "etymology": "Latin rapere「奪い取る」→ 暴力による性的侵害",
+    "derivatives": [
+      "rapist (n.)",
+      "rape victim (n.)",
+      "sexual assault (n.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 3
+  },
+  {
+    "id": 29,
+    "word": "rehabilitation",
+    "pos": "n.",
+    "meaning": "更生；社会復帰；リハビリ",
+    "example": "Prison systems that focus on rehabilitation tend to have lower rates of reoffending.",
+    "translation": "更生に重点を置く刑務所制度は、再犯率が低い傾向がある。",
+    "etymology": "Latin re-「再び」+ habilis「適した」→ 再び社会に適した状態にすること",
+    "derivatives": [
+      "rehabilitate (v.)",
+      "rehabilitative (adj.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 3
+  },
+  {
+    "id": 30,
+    "word": "incarceration",
+    "pos": "n.",
+    "meaning": "収監；投獄",
+    "example": "Critics argue that mass incarceration has failed to reduce crime rates.",
+    "translation": "批評家たちは、大規模な収監が犯罪率の低下に失敗したと主張している。",
+    "etymology": "Latin in-「中に」+ carcer「牢獄」→ 牢獄の中に入れること",
+    "derivatives": [
+      "incarcerate (v.)",
+      "mass incarceration (n.)",
+      "carceral (adj.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 3
+  },
+  {
+    "id": 31,
+    "word": "deterrence",
+    "pos": "n.",
+    "meaning": "抑止；威嚇",
+    "example": "The death penalty is often justified as a deterrence against serious crime, though evidence is mixed.",
+    "translation": "死刑は重大犯罪への抑止力として正当化されることが多いが、証拠は一致していない。",
+    "etymology": "Latin deterrere「怖がらせて遠ざける」→ 脅しによる行動抑止",
+    "derivatives": [
+      "deter (v.)",
+      "deterrent (n.",
+      "adj.)",
+      "nuclear deterrence (n.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 3
+  },
+  {
+    "id": 32,
+    "word": "lawmaker",
+    "pos": "n.",
+    "meaning": "立法者；議員",
+    "example": "Lawmakers are under pressure to reform the criminal justice system.",
+    "translation": "立法者たちは刑事司法制度を改革するよう圧力にさらされている。",
+    "etymology": "law「法律」+ maker「作る人」→ 法律を制定する人",
+    "derivatives": [
+      "legislature (n.)",
+      "legislator (n.)",
+      "law-making (n.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 3
+  },
+  {
+    "id": 33,
+    "word": "sovereignty",
+    "pos": "n.",
+    "meaning": "主権；統治権",
+    "example": "The invasion was condemned as a violation of the country's sovereignty.",
+    "translation": "その侵攻はその国の主権侵害として非難された。",
+    "etymology": "Latin super「上」→ 支配権の最高位にあること",
+    "derivatives": [
+      "sovereign (n.",
+      "adj.)",
+      "sovereign state (n.)",
+      "sovereignty dispute (n.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 3
+  },
+  {
+    "id": 34,
+    "word": "extradition",
+    "pos": "n.",
+    "meaning": "引渡し（犯罪者の国際移送）",
+    "example": "The government signed an extradition treaty to ensure that criminals could not flee justice across borders.",
+    "translation": "政府は、犯罪者が国境を越えて法の裁きを逃れることができないよう犯罪人引渡し条約を締結した。",
+    "etymology": "Latin ex-「外へ」+ traditio「引き渡し」→ 国外へ引き渡すこと",
+    "derivatives": [
+      "extradite (v.)",
+      "extradition treaty (n.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 3
+  },
+  {
+    "id": 35,
+    "word": "perpetrator",
+    "pos": "n.",
+    "meaning": "加害者；犯人",
+    "example": "The perpetrator was identified through CCTV footage taken near the scene of the crime.",
+    "translation": "加害者は犯行現場付近のCCTV映像から特定された。",
+    "etymology": "Latin perpetrare「完全に行う」→ 犯罪を実行した人",
+    "derivatives": [
+      "perpetrate (v.)",
+      "perpetration (n.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 3
+  },
+  {
+    "id": 36,
+    "word": "accomplice",
+    "pos": "n.",
+    "meaning": "共犯者",
+    "example": "The driver of the getaway car was charged as an accomplice to the robbery.",
+    "translation": "逃走車の運転手は強盗の共犯者として起訴された。",
+    "etymology": "Latin com-「共に」+ plicare「折る」→ 犯罪に巻き込まれた者",
+    "derivatives": [
+      "complicit (adj.)",
+      "complicity (n.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 3
+  },
+  {
+    "id": 37,
+    "word": "amnesty",
+    "pos": "n.",
+    "meaning": "恩赦；大赦",
+    "example": "The new government declared a general amnesty for political prisoners.",
+    "translation": "新政府は政治犯に対して一般恩赦を宣言した。",
+    "etymology": "Greek amnestia「忘れること」→ 過去の罪を忘れ、罰しないこと",
+    "derivatives": [
+      "Amnesty International (n.)",
+      "grant amnesty (phr.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 4
+  },
+  {
+    "id": 38,
+    "word": "coercion",
+    "pos": "n.",
+    "meaning": "強制；威圧",
+    "example": "The confession was later dismissed as it was obtained through coercion.",
+    "translation": "自白は強制によって得られたものとして後に棄却された。",
+    "etymology": "Latin coercere「封じ込める」→ 力で行動を強いること",
+    "derivatives": [
+      "coerce (v.)",
+      "coercive (adj.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 4
+  },
+  {
+    "id": 39,
+    "word": "litigation",
+    "pos": "n.",
+    "meaning": "訴訟",
+    "example": "The company faced years of litigation over its handling of toxic waste.",
+    "translation": "その会社は有害廃棄物の処理をめぐって何年もの訴訟に直面した。",
+    "etymology": "Latin litigare「争う」→ 法廷で争うこと",
+    "derivatives": [
+      "litigate (v.)",
+      "litigant (n.)",
+      "litigious (adj.)"
+    ],
+    "topic": "Law & Justice",
+    "topicJp": "法・犯罪・司法",
+    "day": 4
+  },
+  {
+    "id": 40,
+    "word": "criticism",
+    "pos": "n.",
+    "meaning": "批評；批判",
+    "example": "The film received widespread criticism for its unrealistic portrayal of historical events.",
+    "translation": "その映画は歴史的事実の非現実的な描写として広く批判を受けた。",
+    "etymology": "Greek kritikos「判断する能力のある」→ 評価・批判する行為",
+    "derivatives": [
+      "criticize (v.)",
+      "critic (n.)",
+      "critical (adj.)",
+      "self-criticism (n.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 4
+  },
+  {
+    "id": 41,
+    "word": "journalism",
+    "pos": "n.",
+    "meaning": "ジャーナリズム；報道",
+    "example": "Investigative journalism plays a vital role in holding governments accountable.",
+    "translation": "調査報道は政府の説明責任を問う上で重要な役割を果たしている。",
+    "etymology": "French journal「日誌」→ 日々の出来事を記録・報道する職業",
+    "derivatives": [
+      "journalist (n.)",
+      "journalistic (adj.)",
+      "investigative journalism (n.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 4
+  },
+  {
+    "id": 42,
+    "word": "criticise",
+    "pos": "v.",
+    "meaning": "批判する；批評する（英式綴り）",
+    "example": "Opposition politicians were quick to criticise the government's handling of the crisis.",
+    "translation": "野党議員たちはすぐに政府の危機対応を批判した。",
+    "etymology": "Greek kritikos「判断する」→ 欠点・問題点を指摘すること",
+    "derivatives": [
+      "criticism (n.)",
+      "critic (n.)",
+      "criticize (米式)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 4
+  },
+  {
+    "id": 43,
+    "word": "follower",
+    "pos": "n.",
+    "meaning": "フォロワー；信奉者",
+    "example": "Her account gained millions of followers after a video of her speech went viral.",
+    "translation": "彼女のスピーチ動画がバイラルになった後、アカウントは数百万人のフォロワーを獲得した。",
+    "etymology": "Old English folgian「後についていく」→ SNS等で発信者を追う人",
+    "derivatives": [
+      "follow (v.)",
+      "following (n.)",
+      "unfollow (v.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 4
+  },
+  {
+    "id": 44,
+    "word": "influencer",
+    "pos": "n.",
+    "meaning": "インフルエンサー",
+    "example": "Brands increasingly rely on social media influencers to reach younger consumers.",
+    "translation": "ブランドはより若い消費者にリーチするためにSNSインフルエンサーへの依存を強めている。",
+    "etymology": "Latin influere「流れ込む」→ SNS上で大勢に影響を与える人",
+    "derivatives": [
+      "influence (v.",
+      "n.)",
+      "influential (adj.)",
+      "micro-influencer (n.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 4
+  },
+  {
+    "id": 45,
+    "word": "coverage",
+    "pos": "n.",
+    "meaning": "報道；報道範囲",
+    "example": "The event received extensive media coverage due to its political significance.",
+    "translation": "そのイベントは政治的重要性から広範なメディア報道を受けた。",
+    "etymology": "cover「覆う」→ 出来事を取材・報道してカバーすること",
+    "derivatives": [
+      "cover (v.)",
+      "media coverage (n.)",
+      "news coverage (n.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 4
+  },
+  {
+    "id": 46,
+    "word": "falsehood",
+    "pos": "n.",
+    "meaning": "虚偽；嘘",
+    "example": "Spreading deliberate falsehoods on social media can cause serious harm to individuals.",
+    "translation": "SNS上に意図的な虚偽情報を拡散することは、個人に深刻な被害をもたらしうる。",
+    "etymology": "Old English fals「偽りの」+ -hood「状態」→ 偽りの状態・内容",
+    "derivatives": [
+      "false (adj.)",
+      "falsify (v.)",
+      "falsification (n.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 4
+  },
+  {
+    "id": 47,
+    "word": "publicity",
+    "pos": "n.",
+    "meaning": "宣伝；知名度；注目",
+    "example": "The scandal generated enormous publicity, with the story appearing in newspapers worldwide.",
+    "translation": "そのスキャンダルは世界中の新聞に取り上げられ、莫大な注目を集めた。",
+    "etymology": "Latin publicus「公衆の」→ 公衆に知らせること",
+    "derivatives": [
+      "publicize (v.)",
+      "public (adj.)",
+      "publicity stunt (n.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 4
+  },
+  {
+    "id": 48,
+    "word": "publicize",
+    "pos": "v.",
+    "meaning": "宣伝する；公表する",
+    "example": "The charity used social media to publicize its fundraising campaign.",
+    "translation": "その慈善団体はSNSを使って資金調達キャンペーンを宣伝した。",
+    "etymology": "Latin publicus「公衆の」→ 広く知らせる行為",
+    "derivatives": [
+      "publicity (n.)",
+      "public (adj.)",
+      "publicist (n.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 4
+  },
+  {
+    "id": 49,
+    "word": "editorial",
+    "pos": "n.",
+    "meaning": "社説；編集者の（形容詞）",
+    "example": "The newspaper's editorial called for the government to resign over the scandal.",
+    "translation": "その新聞の社説はスキャンダルをめぐって政府の辞任を求めた。",
+    "etymology": "Latin edere「出版する」→ 編集者の意見を示す記事",
+    "derivatives": [
+      "editor (n.)",
+      "edit (v.)",
+      "editorial board (n.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 5
+  },
+  {
+    "id": 50,
+    "word": "objectivity",
+    "pos": "n.",
+    "meaning": "客観性",
+    "example": "Maintaining objectivity is considered a fundamental principle of quality journalism.",
+    "translation": "客観性を保つことは、質の高いジャーナリズムの根本原則とされている。",
+    "etymology": "Latin objectum「投げられたもの（対象）」→ 対象を偏りなく見る姿勢",
+    "derivatives": [
+      "objective (adj.)",
+      "objectively (adv.)",
+      "subjective (adj.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 5
+  },
+  {
+    "id": 51,
+    "word": "authenticity",
+    "pos": "n.",
+    "meaning": "真正性；本物であること",
+    "example": "Readers increasingly question the authenticity of online news sources.",
+    "translation": "読者はオンラインニュースの真正性をますます疑問視している。",
+    "etymology": "Greek authentikos「本物の」→ 偽りなく本物であること",
+    "derivatives": [
+      "authentic (adj.)",
+      "authenticate (v.)",
+      "inauthenticity (n.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 5
+  },
+  {
+    "id": 52,
+    "word": "engagement",
+    "pos": "n.",
+    "meaning": "関与；エンゲージメント；婚約",
+    "example": "High social media engagement does not necessarily indicate that content is accurate.",
+    "translation": "SNSのエンゲージメントが高いことは、必ずしもコンテンツが正確であることを示さない。",
+    "etymology": "Old French engager「誓約する」→ 積極的に関わること",
+    "derivatives": [
+      "engage (v.)",
+      "engaged (adj.)",
+      "disengagement (n.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 5
+  },
+  {
+    "id": 53,
+    "word": "censorship",
+    "pos": "n.",
+    "meaning": "検閲",
+    "example": "Press freedom organisations condemned the government's censorship of independent media.",
+    "translation": "報道の自由に関する組織は、政府による独立メディアへの検閲を非難した。",
+    "etymology": "Latin censor「検査官」→ 情報・表現を制限・抑制すること",
+    "derivatives": [
+      "censor (n.",
+      "v.)",
+      "censored (adj.)",
+      "self-censorship (n.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 5
+  },
+  {
+    "id": 54,
+    "word": "disinformation",
+    "pos": "n.",
+    "meaning": "意図的な偽情報；デマ",
+    "example": "State-sponsored disinformation campaigns have become a serious threat to democratic elections.",
+    "translation": "国家が支援するデマキャンペーンは民主主義的選挙に対する深刻な脅威となっている。",
+    "etymology": "dis-「反する」+ information「情報」→ 意図的に作られた偽情報",
+    "derivatives": [
+      "misinformation (n.)",
+      "disinform (v.)",
+      "disinformation campaign (n.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 5
+  },
+  {
+    "id": 55,
+    "word": "misinformation",
+    "pos": "n.",
+    "meaning": "誤情報（意図的でない場合も含む）",
+    "example": "Health misinformation spread rapidly during the pandemic, causing confusion among the public.",
+    "translation": "パンデミック中に健康に関する誤情報が急速に広まり、一般市民の間に混乱をもたらした。",
+    "etymology": "mis-「誤った」+ information「情報」→ 誤った内容の情報",
+    "derivatives": [
+      "disinformation (n.)",
+      "misinform (v.)",
+      "fact-check (v.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 5
+  },
+  {
+    "id": 56,
+    "word": "surveillance",
+    "pos": "n.",
+    "meaning": "監視；監察",
+    "example": "Critics warn that increased government surveillance poses a threat to civil liberties.",
+    "translation": "批評家たちは、政府による監視強化が市民的自由に対する脅威をもたらすと警告する。",
+    "etymology": "French sur-「上から」+ veiller「見張る」→ 上から見張ること",
+    "derivatives": [
+      "surveille (v.)",
+      "surveillance camera (n.)",
+      "mass surveillance (n.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 5
+  },
+  {
+    "id": 57,
+    "word": "propaganda",
+    "pos": "n.",
+    "meaning": "プロパガンダ；政治宣伝",
+    "example": "The regime's propaganda portrayed all dissidents as enemies of the state.",
+    "translation": "その政権のプロパガンダは、すべての反体制派を国家の敵として描いた。",
+    "etymology": "Latin propagare「広める」→ 特定の思想を広めるための情報",
+    "derivatives": [
+      "propagandist (n.)",
+      "propagandize (v.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 5
+  },
+  {
+    "id": 58,
+    "word": "rhetoric",
+    "pos": "n.",
+    "meaning": "修辞；言辞；口先だけの言葉",
+    "example": "The politician's speech was dismissed as empty rhetoric with no concrete policy proposals.",
+    "translation": "その政治家の演説は、具体的な政策提案のない中身のない言辞として切り捨てられた。",
+    "etymology": "Greek rhētorikē「弁論術」→ 説得のための言語技術（時に中身が伴わない意味も）",
+    "derivatives": [
+      "rhetorical (adj.)",
+      "rhetorician (n.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 5
+  },
+  {
+    "id": 59,
+    "word": "accountability",
+    "pos": "n.",
+    "meaning": "説明責任；アカウンタビリティ",
+    "example": "There is growing demand for greater accountability from social media companies.",
+    "translation": "SNS企業に対してより大きな説明責任を求める声が高まっている。",
+    "etymology": "Latin computare「計算する」→ 行動の結果を説明する義務",
+    "derivatives": [
+      "accountable (adj.)",
+      "account (v.)",
+      "unaccountable (adj.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 5
+  },
+  {
+    "id": 60,
+    "word": "transparency",
+    "pos": "n.",
+    "meaning": "透明性；情報公開",
+    "example": "Voters are increasingly demanding transparency in government spending.",
+    "translation": "有権者は政府支出における透明性をますます求めている。",
+    "etymology": "Latin trans-「通して」+ parere「現れる」→ 見通せる明瞭さ",
+    "derivatives": [
+      "transparent (adj.)",
+      "transparently (adv.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 5
+  },
+  {
+    "id": 61,
+    "word": "polarization",
+    "pos": "n.",
+    "meaning": "（社会・意見の）二極化",
+    "example": "Social media algorithms are often blamed for accelerating political polarization.",
+    "translation": "SNSのアルゴリズムは政治的二極化を加速させているとしばしば非難される。",
+    "etymology": "Greek polus「軸・極」→ 意見や社会が両極端に分かれること",
+    "derivatives": [
+      "polarize (v.)",
+      "polarized (adj.)",
+      "political polarization (n.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 6
+  },
+  {
+    "id": 62,
+    "word": "whistleblower",
+    "pos": "n.",
+    "meaning": "内部告発者",
+    "example": "The whistleblower revealed that the company had been concealing safety data for years.",
+    "translation": "その内部告発者は、会社が何年もの間安全データを隠蔽していたことを暴露した。",
+    "etymology": "whistle「笛を吹く（警告）」+ blow「吹く」→ 不正を告発する人",
+    "derivatives": [
+      "whistle-blow (v.)",
+      "whistleblowing (n.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 6
+  },
+  {
+    "id": 63,
+    "word": "clickbait",
+    "pos": "n.",
+    "meaning": "クリックベイト（扇情的な見出し）",
+    "example": "Many news websites rely on clickbait headlines to drive traffic despite the cost to credibility.",
+    "translation": "多くのニュースサイトは信頼性を犠牲にしてでもトラフィックを集めるためにクリックベイト見出しに頼っている。",
+    "etymology": "click「クリック」+ bait「餌」→ クリックさせるための誇張した見出し",
+    "derivatives": [
+      "click (v.)",
+      "bait (n.)",
+      "clickbait headline (n.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 6
+  },
+  {
+    "id": 64,
+    "word": "virality",
+    "pos": "n.",
+    "meaning": "（情報の）拡散性；バイラル性",
+    "example": "The virality of false news stories often outpaces official corrections.",
+    "translation": "虚偽ニュースの拡散力は公式の訂正をしばしば上回る。",
+    "etymology": "Latin virus「毒・感染源」→ 病気のように急速に広まる性質",
+    "derivatives": [
+      "viral (adj.)",
+      "go viral (phr.)",
+      "viralize (v.)"
+    ],
+    "topic": "Media & Truth",
+    "topicJp": "メディア・情報",
+    "day": 6
+  },
+  {
+    "id": 65,
+    "word": "obesity",
+    "pos": "n.",
+    "meaning": "肥満",
+    "example": "Rising obesity rates have been linked to increased consumption of processed and fast food.",
+    "translation": "肥満率の上昇は、加工食品やファストフードの消費増加と関連付けられている。",
+    "etymology": "Latin obesus「食べ過ぎた」← ob-「完全に」+ edere「食べる」",
+    "derivatives": [
+      "obese (adj.)",
+      "obesity rate (n.)",
+      "morbid obesity (n.)"
+    ],
+    "topic": "Health & Science",
+    "topicJp": "医療・健康・科学",
+    "day": 6
+  },
+  {
+    "id": 66,
+    "word": "caffeine",
+    "pos": "n.",
+    "meaning": "カフェイン",
+    "example": "Excessive caffeine intake can lead to anxiety, insomnia, and increased heart rate.",
+    "translation": "過剰なカフェイン摂取は、不安、不眠、心拍数の増加につながることがある。",
+    "etymology": "フランス語 caféine（コーヒーから）→ コーヒー・茶に含まれる覚醒物質",
+    "derivatives": [
+      "caffeinated (adj.)",
+      "decaffeinated (adj.)",
+      "caffeine intake (n.)"
+    ],
+    "topic": "Health & Science",
+    "topicJp": "医療・健康・科学",
+    "day": 6
+  },
+  {
+    "id": 67,
+    "word": "reproduction",
+    "pos": "n.",
+    "meaning": "生殖；複製；再現",
+    "example": "Climate change threatens the reproduction cycles of many marine species.",
+    "translation": "気候変動は多くの海洋生物の生殖サイクルを脅かしている。",
+    "etymology": "Latin re-「再び」+ producere「生み出す」→ 生命や物を再び生み出すこと",
+    "derivatives": [
+      "reproduce (v.)",
+      "reproductive (adj.)",
+      "asexual reproduction (n.)"
+    ],
+    "topic": "Health & Science",
+    "topicJp": "医療・健康・科学",
+    "day": 6
+  },
+  {
+    "id": 68,
+    "word": "cholesterol",
+    "pos": "n.",
+    "meaning": "コレステロール",
+    "example": "A diet high in saturated fat is known to raise cholesterol levels in the blood.",
+    "translation": "飽和脂肪の多い食事は血中コレステロール値を上昇させることが知られている。",
+    "etymology": "Greek chole「胆汁」+ stereos「固体」→ 胆汁中に発見された固体物質",
+    "derivatives": [
+      "LDL",
+      "HDL",
+      "cholesterol level (n.)"
+    ],
+    "topic": "Health & Science",
+    "topicJp": "医療・健康・科学",
+    "day": 6
+  },
+  {
+    "id": 69,
+    "word": "diagnosis",
+    "pos": "n.",
+    "meaning": "診断",
+    "example": "Early diagnosis of cancer significantly improves the chances of successful treatment.",
+    "translation": "がんの早期診断は治療成功の可能性を大幅に高める。",
+    "etymology": "Greek dia-「通して」+ gnosis「知識」→ 症状を通じて病気を特定すること",
+    "derivatives": [
+      "diagnose (v.)",
+      "diagnostic (adj.)",
+      "misdiagnosis (n.)"
+    ],
+    "topic": "Health & Science",
+    "topicJp": "医療・健康・科学",
+    "day": 6
+  },
+  {
+    "id": 70,
+    "word": "invasive",
+    "pos": "adj.",
+    "meaning": "侵襲性の；侵略的な",
+    "example": "Doctors now prefer non-invasive procedures to reduce risks and recovery time.",
+    "translation": "医師は現在、リスクと回復時間を減らすために非侵襲的な処置を好む。",
+    "etymology": "Latin invadere「攻め込む」→ 体内・領域に入り込む性質",
+    "derivatives": [
+      "invade (v.)",
+      "invasion (n.)",
+      "non-invasive (adj.)"
+    ],
+    "topic": "Health & Science",
+    "topicJp": "医療・健康・科学",
+    "day": 6
+  },
+  {
+    "id": 71,
+    "word": "bloodstream",
+    "pos": "n.",
+    "meaning": "血流；血液循環",
+    "example": "The drug is absorbed into the bloodstream and reaches the brain within minutes.",
+    "translation": "その薬は血流に吸収され、数分以内に脳に到達する。",
+    "etymology": "blood「血液」+ stream「流れ」→ 体内を流れる血液の経路",
+    "derivatives": [
+      "blood (n.)",
+      "circulatory system (n.)",
+      "enter the bloodstream (phr.)"
+    ],
+    "topic": "Health & Science",
+    "topicJp": "医療・健康・科学",
+    "day": 6
+  },
+  {
+    "id": 72,
+    "word": "statin",
+    "pos": "n.",
+    "meaning": "スタチン（コレステロール低下薬）",
+    "example": "Statins are among the most widely prescribed drugs for lowering cholesterol.",
+    "translation": "スタチンはコレステロールを下げるために最も広く処方される薬の一つである。",
+    "etymology": "語尾 -statin「停止させる」→ コレステロール合成を止める薬剤",
+    "derivatives": [
+      "statin therapy (n.)",
+      "statin use (n.)"
+    ],
+    "topic": "Health & Science",
+    "topicJp": "医療・健康・科学",
+    "day": 6
+  },
+  {
+    "id": 73,
+    "word": "depression",
+    "pos": "n.",
+    "meaning": "うつ病；抑うつ；不況",
+    "example": "Depression is one of the leading causes of disability worldwide, affecting hundreds of millions.",
+    "translation": "うつ病は世界的に障害の主な原因の一つであり、数億人に影響を与えている。",
+    "etymology": "Latin deprimere「押し下げる」→ 気分・活力が沈んだ状態",
+    "derivatives": [
+      "depressed (adj.)",
+      "depressive (adj.)",
+      "antidepressant (n.)"
+    ],
+    "topic": "Health & Science",
+    "topicJp": "医療・健康・科学",
+    "day": 7
+  },
+  {
+    "id": 74,
+    "word": "underweight",
+    "pos": "adj.",
+    "meaning": "体重不足の；低体重の",
+    "example": "Children who are underweight are at higher risk of developmental delays.",
+    "translation": "低体重の子どもは発達遅延のリスクが高い。",
+    "etymology": "under-「～未満」+ weight「体重」→ 標準体重を下回っている状態",
+    "derivatives": [
+      "underweight (n.)",
+      "overweight (adj.)",
+      "BMI (n.)"
+    ],
+    "topic": "Health & Science",
+    "topicJp": "医療・健康・科学",
+    "day": 7
+  },
+  {
+    "id": 75,
+    "word": "epidemiologist",
+    "pos": "n.",
+    "meaning": "疫学者",
+    "example": "Epidemiologists warned that the new virus had the potential to spread rapidly across borders.",
+    "translation": "疫学者たちは、新しいウイルスが国境を越えて急速に拡散する可能性があると警告した。",
+    "etymology": "Greek epi-「上に」+ demos「人々」+ logos「学」→ 集団の疾病を研究する人",
+    "derivatives": [
+      "epidemiology (n.)",
+      "epidemic (n.)",
+      "epidemiological (adj.)"
+    ],
+    "topic": "Health & Science",
+    "topicJp": "医療・健康・科学",
+    "day": 7
+  },
+  {
+    "id": 76,
+    "word": "radioactive",
+    "pos": "adj.",
+    "meaning": "放射性の；放射能を帯びた",
+    "example": "The safe disposal of radioactive waste remains one of the greatest challenges in nuclear energy.",
+    "translation": "放射性廃棄物の安全な処分は、核エネルギーにおける最大の課題の一つである。",
+    "etymology": "Latin radius「光線」+ activus「活動する」→ 放射線を放出する性質",
+    "derivatives": [
+      "radioactivity (n.)",
+      "radiation (n.)",
+      "radioactive waste (n.)"
+    ],
+    "topic": "Health & Science",
+    "topicJp": "医療・健康・科学",
+    "day": 7
+  },
+  {
+    "id": 77,
+    "word": "radioactivity",
+    "pos": "n.",
+    "meaning": "放射能；放射性",
+    "example": "The discovery of radioactivity by Marie Curie transformed our understanding of atomic structure.",
+    "translation": "マリー・キュリーによる放射能の発見は、原子構造に対する我々の理解を変えた。",
+    "etymology": "radio-「放射線」+ activity「活動性」→ 放射線を自発的に放出する性質",
+    "derivatives": [
+      "radioactive (adj.)",
+      "radiation (n.)",
+      "radioactive decay (n.)"
+    ],
+    "topic": "Health & Science",
+    "topicJp": "医療・健康・科学",
+    "day": 7
+  },
+  {
+    "id": 78,
+    "word": "statistic",
+    "pos": "n.",
+    "meaning": "統計値；統計",
+    "example": "According to the latest statistics, the mortality rate from the disease has fallen by 30 percent.",
+    "translation": "最新の統計によると、その病気による死亡率は30パーセント低下している。",
+    "etymology": "German Statistik「国家に関するデータ」→ 数量的なデータや分析結果",
+    "derivatives": [
+      "statistics (n.)",
+      "statistical (adj.)",
+      "statistician (n.)"
+    ],
+    "topic": "Health & Science",
+    "topicJp": "医療・健康・科学",
+    "day": 7
+  },
+  {
+    "id": 79,
+    "word": "emergence",
+    "pos": "n.",
+    "meaning": "出現；台頭；発現",
+    "example": "The emergence of antibiotic-resistant bacteria is a growing public health concern.",
+    "translation": "抗生物質耐性菌の出現は、公衆衛生上の懸念として高まっている。",
+    "etymology": "Latin emergere「浮かび上がる」→ 新たに現れ出ること",
+    "derivatives": [
+      "emerge (v.)",
+      "emergent (adj.)",
+      "re-emergence (n.)"
+    ],
+    "topic": "Health & Science",
+    "topicJp": "医療・健康・科学",
+    "day": 7
+  },
+  {
+    "id": 80,
+    "word": "immunization",
+    "pos": "n.",
+    "meaning": "免疫化；予防接種",
+    "example": "Mass immunization campaigns have been credited with the near-elimination of polio worldwide.",
+    "translation": "大規模な予防接種キャンペーンは、世界的なポリオのほぼ根絶に貢献したとされている。",
+    "etymology": "Latin immunis「免除された」→ 病原体に対する免疫を作ること",
+    "derivatives": [
+      "immunize (v.)",
+      "immune (adj.)",
+      "vaccination (n.)"
+    ],
+    "topic": "Health & Science",
+    "topicJp": "医療・健康・科学",
+    "day": 7
+  },
+  {
+    "id": 81,
+    "word": "malnutrition",
+    "pos": "n.",
+    "meaning": "栄養不良",
+    "example": "Malnutrition in early childhood can cause irreversible damage to brain development.",
+    "translation": "幼少期の栄養不良は、脳の発達に取り返しのつかない損傷をもたらすことがある。",
+    "etymology": "Latin malus「悪い」+ nutritio「栄養」→ 栄養状態が悪いこと",
+    "derivatives": [
+      "malnourished (adj.)",
+      "malnutrition rate (n.)",
+      "undernutrition (n.)"
+    ],
+    "topic": "Health & Science",
+    "topicJp": "医療・健康・科学",
+    "day": 7
+  },
+  {
+    "id": 82,
+    "word": "hereditary",
+    "pos": "adj.",
+    "meaning": "遺伝性の；世襲の",
+    "example": "Some forms of heart disease are hereditary and can be detected through genetic testing.",
+    "translation": "心臓病の一部は遺伝性であり、遺伝子検査によって検出できる。",
+    "etymology": "Latin hereditas「相続」→ 親から子へ受け継がれる性質",
+    "derivatives": [
+      "heredity (n.)",
+      "inherit (v.)",
+      "genetic (adj.)"
+    ],
+    "topic": "Health & Science",
+    "topicJp": "医療・健康・科学",
+    "day": 7
+  },
+  {
+    "id": 83,
+    "word": "mortality",
+    "pos": "n.",
+    "meaning": "死亡率；死すべき運命",
+    "example": "Infant mortality rates have dropped significantly in countries with access to clean water.",
+    "translation": "清潔な水が利用できる国では、乳児死亡率が大幅に低下している。",
+    "etymology": "Latin mors「死」→ 死に関する性質や割合",
+    "derivatives": [
+      "mortal (adj.)",
+      "mortality rate (n.)",
+      "immortality (n.)"
+    ],
+    "topic": "Health & Science",
+    "topicJp": "医療・健康・科学",
+    "day": 7
+  },
+  {
+    "id": 84,
+    "word": "immigrant",
+    "pos": "n.",
+    "meaning": "移民；移住者",
+    "example": "Immigrants often face significant barriers when trying to integrate into their new societies.",
+    "translation": "移民はしばしば新しい社会に溶け込もうとする際に大きな障壁に直面する。",
+    "etymology": "Latin in-「中へ」+ migrare「移動する」→ 他国から移ってきた人",
+    "derivatives": [
+      "immigrate (v.)",
+      "immigration (n.)",
+      "immigrant community (n.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 7
+  },
+  {
+    "id": 85,
+    "word": "executive",
+    "pos": "n.",
+    "meaning": "経営幹部；重役；行政府",
+    "example": "Top executives of the company were questioned by regulators over the alleged fraud.",
+    "translation": "その会社の最高幹部たちは詐欺疑惑をめぐって規制当局に質問を受けた。",
+    "etymology": "Latin exsequi「実行する」→ 組織の方針を実行する立場の人",
+    "derivatives": [
+      "execute (v.)",
+      "execution (n.)",
+      "chief executive officer (CEO) (n.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 8
+  },
+  {
+    "id": 86,
+    "word": "labor",
+    "pos": "n.",
+    "meaning": "労働；労働者（米式綴り）",
+    "example": "The rise of automation threatens to displace large numbers of low-skilled labor.",
+    "translation": "自動化の進展は、多数の低熟練労働者を仕事から追い出す脅威となっている。",
+    "etymology": "Latin labor「苦労；労働」→ 報酬を得るための働き",
+    "derivatives": [
+      "labour (英式)",
+      "laborer (n.)",
+      "labor union (n.)",
+      "labor market (n.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 8
+  },
+  {
+    "id": 87,
+    "word": "economist",
+    "pos": "n.",
+    "meaning": "経済学者",
+    "example": "Leading economists warned that the proposed tax cuts would widen the deficit.",
+    "translation": "著名な経済学者たちは、提案されている減税が財政赤字を拡大させると警告した。",
+    "etymology": "Greek oikos「家・世帯」+ nomos「管理」→ 経済を研究する人",
+    "derivatives": [
+      "economics (n.)",
+      "economic (adj.)",
+      "macroeconomist (n.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 8
+  },
+  {
+    "id": 88,
+    "word": "activist",
+    "pos": "n.",
+    "meaning": "活動家；活動主義者",
+    "example": "Environmental activists staged a protest outside the parliament building.",
+    "translation": "環境活動家たちが議会議事堂の外で抗議活動を行った。",
+    "etymology": "Latin activus「活動する」+ -ist「人」→ 社会変革のために積極的に行動する人",
+    "derivatives": [
+      "activism (n.)",
+      "activist group (n.)",
+      "human rights activist (n.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 8
+  },
+  {
+    "id": 89,
+    "word": "scandal",
+    "pos": "n.",
+    "meaning": "スキャンダル；醜聞",
+    "example": "The financial scandal forced the minister to resign from office.",
+    "translation": "財政スキャンダルにより、大臣は辞任を余儀なくされた。",
+    "etymology": "Greek skandalon「躓きの石」→ 道徳的に問題のある暴露",
+    "derivatives": [
+      "scandalous (adj.)",
+      "scandalize (v.)",
+      "political scandal (n.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 8
+  },
+  {
+    "id": 90,
+    "word": "organization",
+    "pos": "n.",
+    "meaning": "組織；団体",
+    "example": "International organizations such as the UN play a key role in resolving global conflicts.",
+    "translation": "国連などの国際組織は、世界的紛争の解決において重要な役割を果たしている。",
+    "etymology": "Greek organon「道具」→ 共通目的のために人が集まった構造体",
+    "derivatives": [
+      "organize (v.)",
+      "organizational (adj.)",
+      "non-governmental organization (NGO) (n.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 8
+  },
+  {
+    "id": 91,
+    "word": "commercialization",
+    "pos": "n.",
+    "meaning": "商業化；商品化",
+    "example": "The commercialization of social media has raised concerns about user privacy.",
+    "translation": "SNSの商業化はユーザーのプライバシーへの懸念を高めている。",
+    "etymology": "Latin commercium「商業」+ -ization「化」→ 商業目的のために変えること",
+    "derivatives": [
+      "commercialize (v.)",
+      "commercial (adj.)",
+      "over-commercialization (n.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 8
+  },
+  {
+    "id": 92,
+    "word": "percentage",
+    "pos": "n.",
+    "meaning": "割合；パーセンテージ",
+    "example": "A high percentage of young people report feeling anxious about their financial future.",
+    "translation": "若者の高い割合が、自分の経済的な将来について不安を感じていると報告している。",
+    "etymology": "per「ごと」+ centum「百」→ 100を基準にした割合",
+    "derivatives": [
+      "percent (n.)",
+      "percentage point (n.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 8
+  },
+  {
+    "id": 93,
+    "word": "capitalism",
+    "pos": "n.",
+    "meaning": "資本主義",
+    "example": "Critics argue that capitalism, left unchecked, inevitably leads to growing inequality.",
+    "translation": "批評家たちは、資本主義は規制されなければ不可避的に格差拡大につながると主張する。",
+    "etymology": "Latin caput「頭；元手」→ 資本を中心とした経済体制",
+    "derivatives": [
+      "capitalist (n.",
+      "adj.)",
+      "capital (n.)",
+      "anti-capitalism (n.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 8
+  },
+  {
+    "id": 94,
+    "word": "affluence",
+    "pos": "n.",
+    "meaning": "富裕；豊かさ",
+    "example": "Growing affluence in urban areas has not always translated into better living conditions for all.",
+    "translation": "都市部の富裕化の進展は、すべての人にとってより良い生活環境への転換を意味するわけではない。",
+    "etymology": "Latin affluere「流れ込む」→ 富が豊かに流れ込む状態",
+    "derivatives": [
+      "affluent (adj.)",
+      "affluence gap (n.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 8
+  },
+  {
+    "id": 95,
+    "word": "investment",
+    "pos": "n.",
+    "meaning": "投資；出資",
+    "example": "Government investment in renewable energy is expected to create thousands of new jobs.",
+    "translation": "再生可能エネルギーへの政府投資は数千の新規雇用を創出すると期待されている。",
+    "etymology": "Latin investire「衣をまとわせる」→ 資金を注ぎ込んで価値を生む行為",
+    "derivatives": [
+      "invest (v.)",
+      "investor (n.)",
+      "return on investment (ROI) (n.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 8
+  },
+  {
+    "id": 96,
+    "word": "productivity",
+    "pos": "n.",
+    "meaning": "生産性",
+    "example": "Remote working has been shown to improve productivity in many sectors.",
+    "translation": "リモートワークは多くの分野で生産性を向上させることが示されている。",
+    "etymology": "Latin producere「生み出す」→ 一定時間・資源で生み出せる量",
+    "derivatives": [
+      "productive (adj.)",
+      "produce (v.)",
+      "unproductive (adj.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 8
+  },
+  {
+    "id": 97,
+    "word": "employer",
+    "pos": "n.",
+    "meaning": "雇用主；使用者",
+    "example": "Employers are increasingly required to provide flexible working arrangements.",
+    "translation": "雇用主はフレキシブルな働き方を提供することをますます求められている。",
+    "etymology": "French employer「使用する」+ -er「人」→ 労働者を雇う立場の人",
+    "derivatives": [
+      "employ (v.)",
+      "employee (n.)",
+      "self-employed (adj.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 9
+  },
+  {
+    "id": 98,
+    "word": "expansion",
+    "pos": "n.",
+    "meaning": "拡大；拡張",
+    "example": "The company announced a major expansion into Asian markets next year.",
+    "translation": "その会社は来年アジア市場への大規模な進出を発表した。",
+    "etymology": "Latin expandere「広げる」→ 規模・範囲が広がること",
+    "derivatives": [
+      "expand (v.)",
+      "expansive (adj.)",
+      "expansion plan (n.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 9
+  },
+  {
+    "id": 99,
+    "word": "projection",
+    "pos": "n.",
+    "meaning": "予測；見通し；投影",
+    "example": "Economic projections suggest that growth will slow significantly in the coming years.",
+    "translation": "経済予測は、今後数年間で成長が大幅に鈍化することを示している。",
+    "etymology": "Latin proicere「前に投げる」→ 将来に向けて数値を投影すること",
+    "derivatives": [
+      "project (v.)",
+      "projected (adj.)",
+      "economic projection (n.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 9
+  },
+  {
+    "id": 100,
+    "word": "collaboration",
+    "pos": "n.",
+    "meaning": "協力；共同作業",
+    "example": "International collaboration is essential for tackling climate change effectively.",
+    "translation": "気候変動に効果的に取り組むためには、国際的な協力が不可欠だ。",
+    "etymology": "Latin com-「共に」+ laborare「働く」→ 共に働くこと",
+    "derivatives": [
+      "collaborate (v.)",
+      "collaborator (n.)",
+      "collaborative (adj.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 9
+  },
+  {
+    "id": 101,
+    "word": "feminism",
+    "pos": "n.",
+    "meaning": "フェミニズム；女性解放運動",
+    "example": "Modern feminism encompasses a wide range of perspectives on gender equality.",
+    "translation": "現代のフェミニズムは、ジェンダー平等に関する幅広い視点を包含している。",
+    "etymology": "Latin femina「女性」+ -ism「主義」→ 女性の権利と平等を求める思想・運動",
+    "derivatives": [
+      "feminist (n.",
+      "adj.)",
+      "feminist movement (n.)",
+      "post-feminism (n.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 9
+  },
+  {
+    "id": 102,
+    "word": "inequality",
+    "pos": "n.",
+    "meaning": "不平等；格差",
+    "example": "Rising income inequality has fuelled social unrest in many developed countries.",
+    "translation": "所得格差の拡大は、多くの先進国で社会不安を煽っている。",
+    "etymology": "in-「否定」+ equality「平等」→ 平等でない状態",
+    "derivatives": [
+      "unequal (adj.)",
+      "equality (n.)",
+      "income inequality (n.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 9
+  },
+  {
+    "id": 103,
+    "word": "discrimination",
+    "pos": "n.",
+    "meaning": "差別；識別",
+    "example": "Legislation against racial discrimination has been strengthened in many countries.",
+    "translation": "人種差別に反対する法律は多くの国で強化されている。",
+    "etymology": "Latin discriminare「分ける」→ 不当な基準で人を区別すること",
+    "derivatives": [
+      "discriminate (v.)",
+      "discriminatory (adj.)",
+      "anti-discrimination (adj.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 9
+  },
+  {
+    "id": 104,
+    "word": "harassment",
+    "pos": "n.",
+    "meaning": "嫌がらせ；ハラスメント",
+    "example": "Workplace harassment can have serious psychological effects on employees.",
+    "translation": "職場でのハラスメントは従業員に深刻な心理的影響を与えることがある。",
+    "etymology": "Old French harer「犬をけしかける」→ 繰り返し行われる精神的・身体的攻撃",
+    "derivatives": [
+      "harass (v.)",
+      "sexual harassment (n.)",
+      "workplace harassment (n.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 9
+  },
+  {
+    "id": 105,
+    "word": "asylum",
+    "pos": "n.",
+    "meaning": "亡命；庇護；精神病院（旧称）",
+    "example": "Thousands of refugees applied for asylum after fleeing conflict in their home country.",
+    "translation": "数千人の難民が母国での紛争から逃れた後に亡命申請を行った。",
+    "etymology": "Greek asylon「略奪されない場所」→ 迫害から守られる安全な場所",
+    "derivatives": [
+      "seek asylum (phr.)",
+      "asylum seeker (n.)",
+      "grant asylum (phr.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 9
+  },
+  {
+    "id": 106,
+    "word": "refugee",
+    "pos": "n.",
+    "meaning": "難民",
+    "example": "The UN estimates that there are more than 100 million refugees and displaced people worldwide.",
+    "translation": "国連は世界に1億人以上の難民と避難民がいると推定している。",
+    "etymology": "French réfugié「避難した人」→ 迫害・紛争から逃れた人",
+    "derivatives": [
+      "refugee camp (n.)",
+      "refugee crisis (n.)",
+      "asylum seeker (n.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 9
+  },
+  {
+    "id": 107,
+    "word": "ideology",
+    "pos": "n.",
+    "meaning": "イデオロギー；思想体系",
+    "example": "The two parties are separated not only by policy but by a fundamental difference in ideology.",
+    "translation": "両党は政策だけでなく、イデオロギーの根本的な違いによっても隔てられている。",
+    "etymology": "Greek idea「形・概念」+ logos「学」→ 社会・政治の在り方についての思想体系",
+    "derivatives": [
+      "ideological (adj.)",
+      "ideologue (n.)",
+      "political ideology (n.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 9
+  },
+  {
+    "id": 108,
+    "word": "austerity",
+    "pos": "n.",
+    "meaning": "緊縮財政；質素",
+    "example": "Years of austerity measures failed to revive the country's struggling economy.",
+    "translation": "数年にわたる緊縮財政措置は、低迷する国の経済を立て直すことができなかった。",
+    "etymology": "Greek austeros「厳しい；渋い」→ 支出を厳しく抑制する財政方針",
+    "derivatives": [
+      "austerity measures (n.)",
+      "fiscal austerity (n.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 9
+  },
+  {
+    "id": 109,
+    "word": "gentrification",
+    "pos": "n.",
+    "meaning": "都市再開発による高級化・住民置き換え",
+    "example": "Gentrification has displaced many long-term residents from their traditional neighborhoods.",
+    "translation": "ジェントリフィケーションにより、多くの長期居住者が伝統的な地域から追い出されている。",
+    "etymology": "gentry「上流中産階級」+ -fication「化」→ 富裕層が流入し地域が高級化すること",
+    "derivatives": [
+      "gentrify (v.)",
+      "gentrified (adj.)",
+      "anti-gentrification (n.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 10
+  },
+  {
+    "id": 110,
+    "word": "plutocracy",
+    "pos": "n.",
+    "meaning": "財閥政治；金権政治",
+    "example": "When wealth becomes too concentrated, democracies risk sliding into plutocracy.",
+    "translation": "富が過度に集中すると、民主主義は金権政治に転落するリスクがある。",
+    "etymology": "Greek ploutos「富」+ kratia「支配」→ 富裕層が支配する政治体制",
+    "derivatives": [
+      "plutocrat (n.)",
+      "plutocratic (adj.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 10
+  },
+  {
+    "id": 111,
+    "word": "disenfranchise",
+    "pos": "v.",
+    "meaning": "（選挙権などを）剥奪する",
+    "example": "New voter ID laws were criticized for effectively disenfranchising low-income citizens.",
+    "translation": "新しい有権者ID法は、低所得市民の選挙権を事実上剥奪するものとして批判された。",
+    "etymology": "dis-「除去」+ enfranchise「権利を与える」→ 参政権・権利を奪うこと",
+    "derivatives": [
+      "disenfranchisement (n.)",
+      "enfranchise (v.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 10
+  },
+  {
+    "id": 112,
+    "word": "remittance",
+    "pos": "n.",
+    "meaning": "送金（海外労働者からの仕送り）",
+    "example": "Remittances from overseas workers account for a significant portion of some countries' GDP.",
+    "translation": "海外労働者からの送金は、一部の国のGDPのかなりの部分を占めている。",
+    "etymology": "Latin remittere「返す；送る」→ 海外から母国への資金送金",
+    "derivatives": [
+      "remit (v.)",
+      "remittance transfer (n.)"
+    ],
+    "topic": "Society & Economy",
+    "topicJp": "社会・政治・経済",
+    "day": 10
+  },
+  {
+    "id": 113,
+    "word": "artefact",
+    "pos": "n.",
+    "meaning": "人工遺物；アーティファクト（英式綴り）",
+    "example": "The museum houses thousands of artefacts recovered from ancient civilizations.",
+    "translation": "その博物館には、古代文明から発掘された数千点の人工遺物が収蔵されている。",
+    "etymology": "Latin arte「技術で」+ factum「作られたもの」→ 人の手で作られた歴史的物品",
+    "derivatives": [
+      "artifact (米式)",
+      "archaeological artefact (n.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 10
+  },
+  {
+    "id": 114,
+    "word": "legend",
+    "pos": "n.",
+    "meaning": "伝説；伝説的人物；（地図の）凡例",
+    "example": "The legend of King Arthur has inspired countless novels, films, and works of art.",
+    "translation": "アーサー王伝説は、数え切れないほどの小説・映画・芸術作品にインスピレーションを与えてきた。",
+    "etymology": "Latin legenda「読まれるべきもの」→ 語り継がれてきた物語",
+    "derivatives": [
+      "legendary (adj.)",
+      "urban legend (n.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 10
+  },
+  {
+    "id": 115,
+    "word": "thinker",
+    "pos": "n.",
+    "meaning": "思想家；思索者",
+    "example": "The Enlightenment produced some of history's most influential political thinkers.",
+    "translation": "啓蒙時代は歴史上最も影響力のある政治思想家の何人かを生み出した。",
+    "etymology": "Old English thencan「考える」+ -er「人」→ 深く考え思索する人",
+    "derivatives": [
+      "think (v.)",
+      "thought (n.)",
+      "free thinker (n.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 10
+  },
+  {
+    "id": 116,
+    "word": "civilization",
+    "pos": "n.",
+    "meaning": "文明；文明社会",
+    "example": "The invention of writing is often considered a defining moment in the history of civilization.",
+    "translation": "文字の発明は、文明史における画期的な瞬間としてしばしば見なされている。",
+    "etymology": "Latin civilis「市民の」→ 高度に組織化された社会・文化の総体",
+    "derivatives": [
+      "civilize (v.)",
+      "civilized (adj.)",
+      "ancient civilization (n.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 10
+  },
+  {
+    "id": 117,
+    "word": "ritualistic",
+    "pos": "adj.",
+    "meaning": "儀式的な；形式的な",
+    "example": "The team's ritualistic warm-up routine helped players focus before each match.",
+    "translation": "チームの儀式的なウォームアップルーティンは、各試合前に選手が集中するのに役立った。",
+    "etymology": "Latin ritus「儀式」+ -istic「的な」→ 儀式の様式に従った",
+    "derivatives": [
+      "ritual (n.)",
+      "ritualize (v.)",
+      "ritualism (n.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 10
+  },
+  {
+    "id": 118,
+    "word": "intellectual",
+    "pos": "n.",
+    "meaning": "知識人；インテリ",
+    "example": "Public intellectuals have a responsibility to make complex ideas accessible to ordinary citizens.",
+    "translation": "公共の知識人は、複雑な思想を一般市民に届けやすくする責任がある。",
+    "etymology": "Latin intellectus「理解力」→ 高度な知的活動に従事する人",
+    "derivatives": [
+      "intellect (n.)",
+      "intellectual (adj.)",
+      "intellectualism (n.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 10
+  },
+  {
+    "id": 119,
+    "word": "professionalism",
+    "pos": "n.",
+    "meaning": "プロ意識；専門家としての姿勢",
+    "example": "The journalist was praised for her professionalism in reporting from a conflict zone.",
+    "translation": "そのジャーナリストは紛争地帯からの報道におけるプロ意識を称えられた。",
+    "etymology": "Latin professio「公言；職業」+ -alism「主義」→ 職業人としての高い倫理・能力",
+    "derivatives": [
+      "professional (adj.",
+      "n.)",
+      "profession (n.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 10
+  },
+  {
+    "id": 120,
+    "word": "novelty",
+    "pos": "n.",
+    "meaning": "目新しさ；新奇性；珍しいもの",
+    "example": "The novelty of the product quickly wore off once cheaper alternatives appeared on the market.",
+    "translation": "安価な代替品が市場に登場すると、その製品の目新しさはすぐに薄れた。",
+    "etymology": "Latin novus「新しい」→ 新しく珍しいことや物",
+    "derivatives": [
+      "novel (adj.)",
+      "novel (n.)",
+      "novelty item (n.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 10
+  },
+  {
+    "id": 121,
+    "word": "anecdote",
+    "pos": "n.",
+    "meaning": "逸話；エピソード",
+    "example": "The professor illustrated his argument with a humorous anecdote about his own research.",
+    "translation": "教授は自身の研究についてのユーモラスな逸話を使って論点を説明した。",
+    "etymology": "Greek anekdota「未公開のもの」→ 人物や出来事に関する短い話",
+    "derivatives": [
+      "anecdotal (adj.)",
+      "anecdotal evidence (n.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 11
+  },
+  {
+    "id": 122,
+    "word": "captive",
+    "pos": "n.",
+    "meaning": "捕虜；囚われの身の人",
+    "example": "The documentary told the story of a captive held by rebels for three years.",
+    "translation": "そのドキュメンタリーは反乱軍に3年間捕らわれた人物の物語を伝えた。",
+    "etymology": "Latin captivus「捕えられた」→ 自由を奪われた人",
+    "derivatives": [
+      "capture (v.)",
+      "captivity (n.)",
+      "captive audience (n.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 11
+  },
+  {
+    "id": 123,
+    "word": "aura",
+    "pos": "n.",
+    "meaning": "雰囲気；オーラ；後光",
+    "example": "The ancient cathedral had an aura of mystery that drew thousands of visitors each year.",
+    "translation": "その古い大聖堂は神秘的なオーラを漂わせ、毎年数千人の訪問者を引き寄せていた。",
+    "etymology": "Greek aura「そよ風；輝き」→ 人や物が発する独特の雰囲気・印象",
+    "derivatives": [
+      "aural (adj.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 11
+  },
+  {
+    "id": 124,
+    "word": "rival",
+    "pos": "n.",
+    "meaning": "ライバル；競争相手",
+    "example": "The two companies have been fierce rivals in the smartphone market for over a decade.",
+    "translation": "2社はスマートフォン市場において10年以上にわたって激しいライバルとして競い合っている。",
+    "etymology": "Latin rivalis「同じ川を使う人」→ 同じ目標を争う相手",
+    "derivatives": [
+      "rivalry (n.)",
+      "rival (adj.",
+      "v.)",
+      "long-standing rival (n.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 11
+  },
+  {
+    "id": 125,
+    "word": "savage",
+    "pos": "adj.",
+    "meaning": "野蛮な；残酷な；激烈な",
+    "example": "The report documented the savage treatment of prisoners in the camp.",
+    "translation": "報告書はその収容所での囚人への残酷な扱いを記録した。",
+    "etymology": "Latin silvaticus「森の」→ 文明化されていない；粗暴な",
+    "derivatives": [
+      "savagely (adv.)",
+      "savagery (n.)",
+      "savage (n.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 11
+  },
+  {
+    "id": 126,
+    "word": "maid",
+    "pos": "n.",
+    "meaning": "女中；メイド；未婚の女性（古）",
+    "example": "The novel tells the story of a Victorian maid who rises to become a respected member of society.",
+    "translation": "その小説は、ビクトリア朝のメイドが社会で尊敬される人物へと成長する物語を描いている。",
+    "etymology": "Old English maegden「少女」→ 家事を担う女性の使用人",
+    "derivatives": [
+      "housemaid (n.)",
+      "lady's maid (n.)",
+      "maiden (n.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 11
+  },
+  {
+    "id": 127,
+    "word": "handful",
+    "pos": "n.",
+    "meaning": "一握り；少数",
+    "example": "Only a handful of students scored above 90 percent on the final examination.",
+    "translation": "期末試験で90パーセントを超えた学生はほんのわずかだった。",
+    "etymology": "hand「手」+ full「いっぱい」→ 手に一杯掴める量→ ごく少量",
+    "derivatives": [
+      "a handful of (phr.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 11
+  },
+  {
+    "id": 128,
+    "word": "mainstream",
+    "pos": "n.",
+    "meaning": "主流；大勢",
+    "example": "Ideas that were once considered radical have gradually entered the mainstream of political debate.",
+    "translation": "かつては急進的と見なされていた考えが、徐々に政治論争の主流に入り込んでいる。",
+    "etymology": "main「主要な」+ stream「流れ」→ 社会の主要な潮流",
+    "derivatives": [
+      "mainstream (adj.)",
+      "mainstream media (n.)",
+      "enter the mainstream (phr.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 11
+  },
+  {
+    "id": 129,
+    "word": "stereotype",
+    "pos": "n.",
+    "meaning": "固定観念；ステレオタイプ",
+    "example": "Media representations often reinforce harmful stereotypes about certain ethnic groups.",
+    "translation": "メディアの表現はしばしば特定の民族集団についての有害な固定観念を強化する。",
+    "etymology": "Greek stereos「固体」+ typos「型」→ 固定した型にはめた見方",
+    "derivatives": [
+      "stereotypical (adj.)",
+      "stereotype (v.)",
+      "gender stereotype (n.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 11
+  },
+  {
+    "id": 130,
+    "word": "prejudice",
+    "pos": "n.",
+    "meaning": "偏見；先入観",
+    "example": "Overcoming prejudice requires both education and personal reflection.",
+    "translation": "偏見を克服するには、教育と個人的な内省の両方が必要だ。",
+    "etymology": "Latin prae-「前に」+ judicium「判断」→ 事実を知る前に下す判断",
+    "derivatives": [
+      "prejudiced (adj.)",
+      "prejudicial (adj.)",
+      "unprejudiced (adj.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 11
+  },
+  {
+    "id": 131,
+    "word": "childish",
+    "pos": "adj.",
+    "meaning": "子供っぽい；幼稚な",
+    "example": "The politician's response to criticism was seen as petty and childish.",
+    "translation": "批判に対するその政治家の反応は、つまらなく子供っぽいと見なされた。",
+    "etymology": "child「子供」+ -ish「～のような」→ 成熟に欠ける幼稚な様子",
+    "derivatives": [
+      "childishly (adv.)",
+      "childishness (n.)",
+      "childlike (adj.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 11
+  },
+  {
+    "id": 132,
+    "word": "assimilation",
+    "pos": "n.",
+    "meaning": "同化（文化的適応）",
+    "example": "The assimilation of immigrants into the host culture has been debated for generations.",
+    "translation": "移民が受け入れ国の文化に同化することは、何世代にもわたって議論されてきた。",
+    "etymology": "Latin ad-「～へ」+ similis「似た」→ 別の集団に溶け込んで似た者になること",
+    "derivatives": [
+      "assimilate (v.)",
+      "cultural assimilation (n.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 12
+  },
+  {
+    "id": 133,
+    "word": "dogma",
+    "pos": "n.",
+    "meaning": "ドグマ；教義；独断",
+    "example": "Scientific progress often requires challenging established dogma.",
+    "translation": "科学の進歩はしばしば確立されたドグマに異議を唱えることを必要とする。",
+    "etymology": "Greek dogma「意見；教え」→ 疑いなく信じられる絶対的な教え",
+    "derivatives": [
+      "dogmatic (adj.)",
+      "dogmatism (n.)",
+      "religious dogma (n.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 12
+  },
+  {
+    "id": 134,
+    "word": "hegemony",
+    "pos": "n.",
+    "meaning": "覇権；主導権",
+    "example": "The novel challenges the cultural hegemony of Western literature in global publishing.",
+    "translation": "その小説は、世界の出版業界における西洋文学の文化的覇権に異議を唱えている。",
+    "etymology": "Greek hegemon「指導者」→ 政治・文化的な支配的影響力",
+    "derivatives": [
+      "hegemonic (adj.)",
+      "hegemon (n.)",
+      "cultural hegemony (n.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 12
+  },
+  {
+    "id": 135,
+    "word": "iconoclast",
+    "pos": "n.",
+    "meaning": "因習打破者；偶像破壊者",
+    "example": "She was regarded as an iconoclast who challenged every convention of the art world.",
+    "translation": "彼女は美術界のあらゆる慣例に挑戦した因習打破者と見なされていた。",
+    "etymology": "Greek eikon「像」+ klastēs「壊す者」→ 伝統的な権威・慣習を破る者",
+    "derivatives": [
+      "iconoclastic (adj.)",
+      "iconoclasm (n.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 12
+  },
+  {
+    "id": 136,
+    "word": "vernacular",
+    "pos": "n.",
+    "meaning": "方言；土着語；日常語",
+    "example": "The author chose to write in the local vernacular to reach a wider community of readers.",
+    "translation": "著者はより広い読者層に届けるために地域の日常語で書くことを選んだ。",
+    "etymology": "Latin vernaculus「土着の奴隷の」→ その土地で自然に使われる言葉",
+    "derivatives": [
+      "vernacular (adj.)",
+      "local vernacular (n.)"
+    ],
+    "topic": "Culture & Identity",
+    "topicJp": "文化・思想・言語",
+    "day": 12
+  },
+  {
+    "id": 137,
+    "word": "species",
+    "pos": "n.",
+    "meaning": "種（生物分類）",
+    "example": "Scientists estimate that thousands of species are at risk of extinction within the next century.",
+    "translation": "科学者たちは、次の世紀以内に数千の種が絶滅の危機に瀕すると推定している。",
+    "etymology": "Latin species「外観；種類」→ 共通の特徴を持つ生物の分類単位",
+    "derivatives": [
+      "speciation (n.)",
+      "endangered species (n.)",
+      "invasive species (n.)"
+    ],
+    "topic": "Eco & Technology",
+    "topicJp": "環境・テクノロジー",
+    "day": 12
+  },
+  {
+    "id": 138,
+    "word": "relational",
+    "pos": "adj.",
+    "meaning": "関係的な；相互関係の",
+    "example": "Researchers are studying the relational dynamics between humans and artificial intelligence.",
+    "translation": "研究者たちは人間と人工知能の間の相互関係的な力学を研究している。",
+    "etymology": "Latin relatus「持ち帰られた」→ 関係性・相互作用に関する性質",
+    "derivatives": [
+      "relation (n.)",
+      "relationship (n.)",
+      "relational database (n.)"
+    ],
+    "topic": "Eco & Technology",
+    "topicJp": "環境・テクノロジー",
+    "day": 12
+  },
+  {
+    "id": 139,
+    "word": "guerrilla",
+    "pos": "n.",
+    "meaning": "ゲリラ；非正規戦闘員",
+    "example": "Guerrilla tactics proved effective against the vastly superior conventional forces.",
+    "translation": "ゲリラ戦術は、はるかに優勢な正規軍に対して有効であることが証明された。",
+    "etymology": "Spanish guerra「戦争」の縮小形→ 小規模・非正規の戦闘員・戦術",
+    "derivatives": [
+      "guerrilla warfare (n.)",
+      "guerrilla tactics (n.)"
+    ],
+    "topic": "Eco & Technology",
+    "topicJp": "環境・テクノロジー",
+    "day": 12
+  },
+  {
+    "id": 140,
+    "word": "robotic",
+    "pos": "adj.",
+    "meaning": "ロボットの；機械的な",
+    "example": "Robotic surgery allows doctors to perform procedures with greater precision and less invasion.",
+    "translation": "ロボット手術により、医師はより精密で侵襲性の低い手術を行うことができる。",
+    "etymology": "Czech robota「強制労働」+ -ic「的な」→ ロボットのような性質",
+    "derivatives": [
+      "robot (n.)",
+      "robotics (n.)",
+      "robotic surgery (n.)"
+    ],
+    "topic": "Eco & Technology",
+    "topicJp": "環境・テクノロジー",
+    "day": 12
+  },
+  {
+    "id": 141,
+    "word": "assembly",
+    "pos": "n.",
+    "meaning": "組立；集会；議会",
+    "example": "The new factory uses robotic assembly lines to produce electric vehicles.",
+    "translation": "その新工場はロボット組み立てラインを使用して電気自動車を製造している。",
+    "etymology": "Latin assimulare「集める」→ 人・部品を一か所に集めること",
+    "derivatives": [
+      "assemble (v.)",
+      "assembly line (n.)",
+      "national assembly (n.)"
+    ],
+    "topic": "Eco & Technology",
+    "topicJp": "環境・テクノロジー",
+    "day": 12
+  },
+  {
+    "id": 142,
+    "word": "biodiversity",
+    "pos": "n.",
+    "meaning": "生物多様性",
+    "example": "Deforestation is one of the leading causes of biodiversity loss in tropical regions.",
+    "translation": "森林破壊は熱帯地域における生物多様性喪失の主要な原因の一つだ。",
+    "etymology": "Greek bios「生命」+ Latin diversitas「多様性」→ 生命の多様な存在",
+    "derivatives": [
+      "biodiversity loss (n.)",
+      "biodiversity hotspot (n.)"
+    ],
+    "topic": "Eco & Technology",
+    "topicJp": "環境・テクノロジー",
+    "day": 12
+  },
+  {
+    "id": 143,
+    "word": "autonomous",
+    "pos": "adj.",
+    "meaning": "自律的な；自動の；自治の",
+    "example": "Autonomous vehicles are expected to transform urban transport within the next decade.",
+    "translation": "自律走行車は次の10年以内に都市交通を変革すると予想されている。",
+    "etymology": "Greek autos「自分」+ nomos「法律・規則」→ 自分自身の規則に従う",
+    "derivatives": [
+      "autonomy (n.)",
+      "autonomously (adv.)",
+      "autonomous vehicle (n.)"
+    ],
+    "topic": "Eco & Technology",
+    "topicJp": "環境・テクノロジー",
+    "day": 13
+  },
+  {
+    "id": 144,
+    "word": "genomics",
+    "pos": "n.",
+    "meaning": "ゲノム科学",
+    "example": "Advances in genomics have made it possible to identify genetic causes of rare diseases.",
+    "translation": "ゲノム科学の進歩により、希少疾患の遺伝的原因を特定することが可能になった。",
+    "etymology": "Greek genomē「全遺伝情報」+ -ics「学」→ 生物の全遺伝情報を研究する学問",
+    "derivatives": [
+      "genome (n.)",
+      "genomic (adj.)",
+      "genomics research (n.)"
+    ],
+    "topic": "Eco & Technology",
+    "topicJp": "環境・テクノロジー",
+    "day": 13
+  },
+  {
+    "id": 145,
+    "word": "carbon footprint",
+    "pos": "n.",
+    "meaning": "カーボンフットプリント",
+    "example": "Companies are under pressure to reduce their carbon footprint and adopt sustainable practices.",
+    "translation": "企業はカーボンフットプリントを削減し、持続可能な慣行を採用するよう圧力を受けている。",
+    "etymology": "carbon「炭素（CO₂）」+ footprint「足跡」→ 活動が生む温室効果ガスの量",
+    "derivatives": [
+      "carbon emission (n.)",
+      "carbon offset (n.)",
+      "carbon neutral (adj.)"
+    ],
+    "topic": "Eco & Technology",
+    "topicJp": "環境・テクノロジー",
+    "day": 13
+  },
+  {
+    "id": 146,
+    "word": "respectively",
+    "pos": "adv.",
+    "meaning": "それぞれに；各々",
+    "example": "The first and second prizes went to students from Tokyo and Osaka respectively.",
+    "translation": "1位と2位の賞は、それぞれ東京と大阪の学生に贈られた。",
+    "etymology": "Latin respectus「顧みること」→ 述べた順にそれぞれ対応させること",
+    "derivatives": [
+      "respective (adj.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 13
+  },
+  {
+    "id": 147,
+    "word": "necessarily",
+    "pos": "adv.",
+    "meaning": "必然的に；必ずしも（notと共に）",
+    "example": "A high salary does not necessarily lead to greater job satisfaction.",
+    "translation": "高い給料は必ずしも仕事上の満足感の向上につながるわけではない。",
+    "etymology": "Latin necesse「避けられない」→ 避けられない形で；「not necessarily」で「必ずしも〜でない」",
+    "derivatives": [
+      "necessary (adj.)",
+      "necessity (n.)",
+      "unnecessarily (adv.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 13
+  },
+  {
+    "id": 148,
+    "word": "assumption",
+    "pos": "n.",
+    "meaning": "前提；仮定；思い込み",
+    "example": "The argument was flawed because it rested on an unexamined assumption.",
+    "translation": "その議論は検証されていない前提に依拠していたため欠陥があった。",
+    "etymology": "Latin assumere「取り込む；前提とする」→ 証拠なく真実とみなすこと",
+    "derivatives": [
+      "assume (v.)",
+      "assumed (adj.)",
+      "unwarranted assumption (n.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 13
+  },
+  {
+    "id": 149,
+    "word": "previously",
+    "pos": "adv.",
+    "meaning": "以前に；先に",
+    "example": "The theory had previously been rejected by the scientific community.",
+    "translation": "その理論は以前、科学界によって否定されていた。",
+    "etymology": "Latin prae「前に」→ 現在の時点より前の時点において",
+    "derivatives": [
+      "previous (adj.)",
+      "prior (adj.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 13
+  },
+  {
+    "id": 150,
+    "word": "threaten",
+    "pos": "v.",
+    "meaning": "脅かす；〜の恐れがある",
+    "example": "Rising sea levels threaten coastal communities in many parts of the world.",
+    "translation": "海面上昇は世界各地の沿岸地域を脅かしている。",
+    "etymology": "Old English thrēat「圧力；群れ」→ 危害を加えると示唆すること",
+    "derivatives": [
+      "threat (n.)",
+      "threatening (adj.)",
+      "life-threatening (adj.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 13
+  },
+  {
+    "id": 151,
+    "word": "expectation",
+    "pos": "n.",
+    "meaning": "期待；予想；見込み",
+    "example": "The results far exceeded expectations, surprising even the most optimistic researchers.",
+    "translation": "結果は期待をはるかに超え、最も楽観的な研究者さえも驚かせた。",
+    "etymology": "Latin exspectare「外を見て待つ」→ 起こると思って待つ心理状態",
+    "derivatives": [
+      "expect (v.)",
+      "expected (adj.)",
+      "beyond expectations (phr.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 13
+  },
+  {
+    "id": 152,
+    "word": "reaction",
+    "pos": "n.",
+    "meaning": "反応；反発；反動",
+    "example": "The government's reaction to the protest was widely criticized as disproportionate.",
+    "translation": "抗議活動に対する政府の反応は、不均衡だとして広く批判された。",
+    "etymology": "Latin re-「返して」+ actio「行動」→ 何かに対して返す行動・反応",
+    "derivatives": [
+      "react (v.)",
+      "reactive (adj.)",
+      "chain reaction (n.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 13
+  },
+  {
+    "id": 153,
+    "word": "originally",
+    "pos": "adv.",
+    "meaning": "もともと；当初は；独創的に",
+    "example": "The building was originally designed as a private home before being converted into a museum.",
+    "translation": "その建物はもともと個人住宅として設計され、その後博物館に転用された。",
+    "etymology": "Latin origo「起源」→ 物事が最初に存在した状態において",
+    "derivatives": [
+      "original (adj.)",
+      "origin (n.)",
+      "originality (n.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 13
+  },
+  {
+    "id": 154,
+    "word": "suspiciously",
+    "pos": "adv.",
+    "meaning": "疑わしげに；怪しいほど",
+    "example": "The witness claimed that the man had been behaving suspiciously before the incident.",
+    "translation": "目撃者は、その男が事件前に怪しげな行動をしていたと主張した。",
+    "etymology": "Latin suspicere「下から見上げる；疑う」→ 疑念を持ちながら",
+    "derivatives": [
+      "suspicious (adj.)",
+      "suspicion (n.)",
+      "suspect (v.",
+      "n.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 14
+  },
+  {
+    "id": 155,
+    "word": "judgment",
+    "pos": "n.",
+    "meaning": "判断；評価；判決",
+    "example": "Making hasty judgments about people based on their appearance is a common bias.",
+    "translation": "外見に基づいて人を性急に判断するのはよくある偏見だ。",
+    "etymology": "Latin judicare「法的に判断する」→ 正誤・優劣を見極める認知行為",
+    "derivatives": [
+      "judge (v.",
+      "n.)",
+      "judgmental (adj.)",
+      "pass judgment (phr.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 14
+  },
+  {
+    "id": 156,
+    "word": "assessment",
+    "pos": "n.",
+    "meaning": "評価；査定；アセスメント",
+    "example": "An honest assessment of the situation is necessary before any decisions can be made.",
+    "translation": "いかなる決定を下す前にも、状況の正直な評価が必要だ。",
+    "etymology": "Latin assidere「隣に座る＝評価する」→ 価値・能力などを判断すること",
+    "derivatives": [
+      "assess (v.)",
+      "assessed (adj.)",
+      "self-assessment (n.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 14
+  },
+  {
+    "id": 157,
+    "word": "involvement",
+    "pos": "n.",
+    "meaning": "関与；参加",
+    "example": "His involvement in the cover-up was confirmed by several witnesses.",
+    "translation": "隠蔽工作への彼の関与は、複数の証人によって確認された。",
+    "etymology": "Latin involvere「巻き込む」→ 事柄に深く関わっている状態",
+    "derivatives": [
+      "involve (v.)",
+      "involved (adj.)",
+      "non-involvement (n.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 14
+  },
+  {
+    "id": 158,
+    "word": "ignorance",
+    "pos": "n.",
+    "meaning": "無知；知らないこと",
+    "example": "Ignorance of the law is not accepted as a valid defence in most legal systems.",
+    "translation": "法の不知は、ほとんどの法制度において有効な弁護とは認められない。",
+    "etymology": "Latin ignorare「知らない」→ 知識や情報が欠けている状態",
+    "derivatives": [
+      "ignorant (adj.)",
+      "ignore (v.)",
+      "blissful ignorance (phr.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 14
+  },
+  {
+    "id": 159,
+    "word": "occurrence",
+    "pos": "n.",
+    "meaning": "出来事；発生；生起",
+    "example": "Extreme weather events are becoming an increasingly common occurrence worldwide.",
+    "translation": "極端な気象現象は世界中でますます一般的な出来事となりつつある。",
+    "etymology": "Latin occurrere「出会う；起こる」→ ある事態が生じること",
+    "derivatives": [
+      "occur (v.)",
+      "recurrence (n.)",
+      "common occurrence (n.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 14
+  },
+  {
+    "id": 160,
+    "word": "economical",
+    "pos": "adj.",
+    "meaning": "経済的な；節約的な（economic「経済の」と区別）",
+    "example": "LED lighting is a more economical option in the long run than traditional bulbs.",
+    "translation": "LED照明は長期的には従来の電球よりも経済的な選択肢だ。",
+    "etymology": "Greek oikos「家」+ nomos「管理」→ 無駄のない、効率的な",
+    "derivatives": [
+      "economically (adv.)",
+      "economy (n.)",
+      "uneconomical (adj.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 14
+  },
+  {
+    "id": 161,
+    "word": "ultimately",
+    "pos": "adv.",
+    "meaning": "最終的には；結局",
+    "example": "Ultimately, the success of the policy depends on public cooperation.",
+    "translation": "最終的には、その政策の成否は市民の協力にかかっている。",
+    "etymology": "Latin ultimus「最後の」→ すべてを経た末の最終的な結果",
+    "derivatives": [
+      "ultimate (adj.)",
+      "ultimatum (n.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 14
+  },
+  {
+    "id": 162,
+    "word": "significantly",
+    "pos": "adv.",
+    "meaning": "著しく；大幅に；意味深く",
+    "example": "Air quality has improved significantly since the introduction of stricter emissions standards.",
+    "translation": "より厳しい排出基準の導入以来、大気質は著しく改善された。",
+    "etymology": "Latin significare「意味を示す」→ 無視できないほど重要な程度で",
+    "derivatives": [
+      "significant (adj.)",
+      "significance (n.)",
+      "insignificant (adj.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 14
+  },
+  {
+    "id": 163,
+    "word": "interpretation",
+    "pos": "n.",
+    "meaning": "解釈；説明；通訳",
+    "example": "The court's interpretation of the law was later challenged on appeal.",
+    "translation": "法律に対する裁判所の解釈は後に控訴審で争われた。",
+    "etymology": "Latin interpretari「仲介する；説明する」→ 意味を理解し説明すること",
+    "derivatives": [
+      "interpret (v.)",
+      "interpreter (n.)",
+      "misinterpretation (n.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 14
+  },
+  {
+    "id": 164,
+    "word": "necessity",
+    "pos": "n.",
+    "meaning": "必要性；必需品",
+    "example": "The necessity of international cooperation on climate change cannot be overstated.",
+    "translation": "気候変動における国際協力の必要性はいくら強調してもしすぎることはない。",
+    "etymology": "Latin necesse「避けられない」→ なくてはならない性質・もの",
+    "derivatives": [
+      "necessary (adj.)",
+      "necessarily (adv.)",
+      "necessitate (v.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 14
+  },
+  {
+    "id": 165,
+    "word": "creation",
+    "pos": "n.",
+    "meaning": "創造；創作物；作品",
+    "example": "The creation of new jobs is central to the government's economic recovery plan.",
+    "translation": "新たな雇用の創出は、政府の経済回復計画の中心に据えられている。",
+    "etymology": "Latin creare「生み出す」→ 新しいものを作り出す行為・その結果",
+    "derivatives": [
+      "create (v.)",
+      "creator (n.)",
+      "creative (adj.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 15
+  },
+  {
+    "id": 166,
+    "word": "excessive",
+    "pos": "adj.",
+    "meaning": "過度の；行きすぎた",
+    "example": "The report criticized the use of excessive force by police officers.",
+    "translation": "報告書は警察官による過度の武力行使を批判した。",
+    "etymology": "Latin excedere「超え出る」→ 適切な範囲を超えた",
+    "derivatives": [
+      "exceed (v.)",
+      "excess (n.)",
+      "excessively (adv.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 15
+  },
+  {
+    "id": 167,
+    "word": "inconsistent",
+    "pos": "adj.",
+    "meaning": "一貫性のない；矛盾した",
+    "example": "Her statements to the police were found to be inconsistent with the CCTV footage.",
+    "translation": "彼女の警察への供述はCCTV映像と矛盾していることが判明した。",
+    "etymology": "in-「否定」+ consistere「一致する」→ 前後・相互に食い違っている",
+    "derivatives": [
+      "consistent (adj.)",
+      "inconsistency (n.)",
+      "consistently (adv.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 15
+  },
+  {
+    "id": 168,
+    "word": "vicious",
+    "pos": "adj.",
+    "meaning": "残忍な；悪意のある；激しい",
+    "example": "The candidate faced a vicious personal attack during the televised debate.",
+    "translation": "その候補者はテレビ討論中に激烈な個人攻撃にさらされた。",
+    "etymology": "Latin vitiosus「欠陥のある」→ 道徳的に欠陥があり凶暴な",
+    "derivatives": [
+      "viciously (adv.)",
+      "viciousness (n.)",
+      "vicious cycle (n.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 15
+  },
+  {
+    "id": 169,
+    "word": "fatal",
+    "pos": "adj.",
+    "meaning": "致命的な；死に至る",
+    "example": "A fatal flaw in the design caused the bridge to collapse during heavy rain.",
+    "translation": "設計上の致命的な欠陥が大雨の際に橋の崩壊を引き起こした。",
+    "etymology": "Latin fatalis「運命の」→ 死を引き起こすほど深刻な",
+    "derivatives": [
+      "fatally (adv.)",
+      "fatality (n.)",
+      "fate (n.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 15
+  },
+  {
+    "id": 170,
+    "word": "risky",
+    "pos": "adj.",
+    "meaning": "リスクのある；危険を伴う",
+    "example": "Investing in new technology is always risky, but the potential rewards can be enormous.",
+    "translation": "新技術への投資は常にリスクを伴うが、潜在的な見返りは莫大なものになりうる。",
+    "etymology": "French risque「危険」→ 悪い結果になる可能性を伴う",
+    "derivatives": [
+      "risk (n.",
+      "v.)",
+      "riskier",
+      "riskiest"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 15
+  },
+  {
+    "id": 171,
+    "word": "effectively",
+    "pos": "adv.",
+    "meaning": "効果的に；事実上",
+    "example": "The new policy effectively bans the use of single-use plastics in public spaces.",
+    "translation": "その新しい政策は公共の場での使い捨てプラスチックの使用を事実上禁止している。",
+    "etymology": "Latin efficere「成し遂げる」→ 望む結果を生む形で",
+    "derivatives": [
+      "effective (adj.)",
+      "effectiveness (n.)",
+      "ineffectively (adv.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 15
+  },
+  {
+    "id": 172,
+    "word": "efficiently",
+    "pos": "adv.",
+    "meaning": "効率よく；無駄なく",
+    "example": "New software allows companies to manage their operations more efficiently.",
+    "translation": "新しいソフトウェアにより、企業はより効率的に業務を管理できる。",
+    "etymology": "Latin efficere「成し遂げる」→ 最小の労力・資源で最大の結果を出す形で",
+    "derivatives": [
+      "efficient (adj.)",
+      "efficiency (n.)",
+      "inefficient (adj.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 15
+  },
+  {
+    "id": 173,
+    "word": "considerably",
+    "pos": "adv.",
+    "meaning": "かなり；相当に",
+    "example": "The cost of living has risen considerably over the past five years.",
+    "translation": "生活費はこの5年間でかなり上昇している。",
+    "etymology": "Latin considerare「注意深く見る」→ 無視できないほどの程度",
+    "derivatives": [
+      "considerable (adj.)",
+      "consider (v.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 15
+  },
+  {
+    "id": 174,
+    "word": "precisely",
+    "pos": "adv.",
+    "meaning": "正確に；まさしく",
+    "example": "That is precisely the kind of evidence needed to support this argument.",
+    "translation": "それはまさしくこの議論を裏付けるために必要な種類の証拠だ。",
+    "etymology": "Latin praecidere「前で切る」→ 余分なく正確に",
+    "derivatives": [
+      "precise (adj.)",
+      "precision (n.)",
+      "imprecise (adj.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 15
+  },
+  {
+    "id": 175,
+    "word": "undoubtedly",
+    "pos": "adv.",
+    "meaning": "疑いなく；確かに",
+    "example": "The discovery was undoubtedly one of the most important scientific breakthroughs of the century.",
+    "translation": "その発見は疑いなく今世紀最も重要な科学的突破口の一つだった。",
+    "etymology": "un-「否定」+ doubt「疑い」→ 疑いの余地がない形で",
+    "derivatives": [
+      "undoubted (adj.)",
+      "doubt (n.",
+      "v.)",
+      "doubtless (adv.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 15
+  },
+  {
+    "id": 176,
+    "word": "admittedly",
+    "pos": "adv.",
+    "meaning": "確かに；認めるところでは",
+    "example": "Admittedly, the evidence is not conclusive, but it strongly suggests a link.",
+    "translation": "確かに証拠は決定的ではないが、強くつながりを示唆している。",
+    "etymology": "Latin admittere「受け入れる」→ 都合の悪い事実を認めながら",
+    "derivatives": [
+      "admit (v.)",
+      "admission (n.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 16
+  },
+  {
+    "id": 177,
+    "word": "financially",
+    "pos": "adv.",
+    "meaning": "財政的に；金銭的に",
+    "example": "Many young people are struggling financially due to rising housing costs.",
+    "translation": "多くの若者が住宅費の高騰により経済的に苦しんでいる。",
+    "etymology": "Latin finis「終わり；決済」→ お金・資金に関して",
+    "derivatives": [
+      "financial (adj.)",
+      "finance (n.)",
+      "financially viable (adj.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 16
+  },
+  {
+    "id": 178,
+    "word": "disproportionately",
+    "pos": "adv.",
+    "meaning": "不釣り合いなほど；過度に",
+    "example": "Low-income communities are disproportionately affected by air pollution.",
+    "translation": "低所得地域は不釣り合いなほど大気汚染の影響を受けている。",
+    "etymology": "dis-「否定」+ proportionate「均衡のとれた」→ バランスを著しく欠いた形で",
+    "derivatives": [
+      "disproportionate (adj.)",
+      "proportion (n.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 16
+  },
+  {
+    "id": 179,
+    "word": "afterwards",
+    "pos": "adv.",
+    "meaning": "その後；のちに（英式）",
+    "example": "The prime minister gave a brief statement to the press afterwards.",
+    "translation": "首相はその後、報道陣に短い声明を発表した。",
+    "etymology": "after「後に」+ wards「方向」→ ある出来事の後の時点で",
+    "derivatives": [
+      "afterward (米式)",
+      "later (adv.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 16
+  },
+  {
+    "id": 180,
+    "word": "strictly",
+    "pos": "adv.",
+    "meaning": "厳密に；厳格に",
+    "example": "Strictly speaking, the regulation applies only to businesses with more than fifty employees.",
+    "translation": "厳密に言えば、その規制は50人以上の従業員を抱える企業にのみ適用される。",
+    "etymology": "Latin strictus「引き締めた」→ 基準や規則から逸脱しない形で",
+    "derivatives": [
+      "strict (adj.)",
+      "strictness (n.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 16
+  },
+  {
+    "id": 181,
+    "word": "frankly",
+    "pos": "adv.",
+    "meaning": "率直に；正直に言って",
+    "example": "Frankly, I think the proposed solution is unlikely to work in practice.",
+    "translation": "率直に言って、提案された解決策は実際には機能しそうにないと思う。",
+    "etymology": "German frank「自由な；率直な」→ 隠すことなく正直に",
+    "derivatives": [
+      "frank (adj.)",
+      "frankness (n.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 16
+  },
+  {
+    "id": 182,
+    "word": "economically",
+    "pos": "adv.",
+    "meaning": "経済的に；節約して",
+    "example": "The region is economically dependent on tourism and fishing.",
+    "translation": "その地域は経済的に観光業と漁業に依存している。",
+    "etymology": "Greek oikos「家」+ nomos「管理」→ 経済・節約の観点から",
+    "derivatives": [
+      "economic (adj.)",
+      "economy (n.)",
+      "economical (adj.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 16
+  },
+  {
+    "id": 183,
+    "word": "disapprove",
+    "pos": "v.",
+    "meaning": "不賛成である；否認する",
+    "example": "Many citizens disapprove of the government's plan to cut funding for public services.",
+    "translation": "多くの市民は公共サービスの予算を削減するという政府の計画に反対している。",
+    "etymology": "dis-「否定」+ approve「承認する」→ 承認しない；反対する",
+    "derivatives": [
+      "disapproval (n.)",
+      "disapproving (adj.)",
+      "approve (v.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 16
+  },
+  {
+    "id": 184,
+    "word": "depress",
+    "pos": "v.",
+    "meaning": "意気消沈させる；（価格・活動を）低下させる",
+    "example": "A decline in consumer confidence can depress economic growth.",
+    "translation": "消費者信頼感の低下は経済成長を抑制しうる。",
+    "etymology": "Latin deprimere「押し下げる」→ 気分や水準を下げること",
+    "derivatives": [
+      "depression (n.)",
+      "depressing (adj.)",
+      "depressed (adj.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 16
+  },
+  {
+    "id": 185,
+    "word": "flatter",
+    "pos": "v.",
+    "meaning": "おだてる；実際より良く見せる",
+    "example": "Politicians often flatter voters with promises that are unlikely to be kept.",
+    "translation": "政治家はしばしば守られそうにない約束で有権者をおだてる。",
+    "etymology": "Old French flater「平らにする」→ 相手の気分を上げるように褒めること",
+    "derivatives": [
+      "flattery (n.)",
+      "flattering (adj.)",
+      "flattered (adj.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 16
+  },
+  {
+    "id": 186,
+    "word": "analyze",
+    "pos": "v.",
+    "meaning": "分析する",
+    "example": "Students are required to analyze primary sources and develop their own arguments.",
+    "translation": "学生は一次資料を分析し、自分自身の議論を展開することが求められる。",
+    "etymology": "Greek analyein「解き放つ」→ 全体を要素に分解して調べること",
+    "derivatives": [
+      "analysis (n.)",
+      "analyst (n.)",
+      "analytical (adj.)"
+    ],
+    "topic": "Critical Thinking",
+    "topicJp": "議論・論理・表現",
+    "day": 16
+  }
+]
